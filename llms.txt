@@ -8,7 +8,20 @@
 - [Digitální AI asistent pro web](https://nitiva.cz/ai-asistent-pro-web/): odpovídá návštěvníkům webu, spuštění během pár dnů.
 - [AI telefonní asistent](https://nitiva.cz/ai-telefon/): přijme hovor a pošle vám krátké shrnutí.
 - [Správa sociálních sítí](https://nitiva.cz/socialni-site/)
-- [Web a AI odpovídač po slovensky](https://nitiva.cz/sk/)
+- [Web a AI odpovídač po slovensky](https://nitiva.cz/sk/): pro firmy na Slovensku, ceny v eurech (viz níže).
+- [English version](https://nitiva.cz/en/)
+
+## Ceny (konečné, nejsem plátce DPH)
+- Samostatný nový web: od 3 900 Kč jednorázově (https://nitiva.cz/tvorba-webu/).
+- Balíček První dotaz (web, odpovídač a 8 příspěvků měsíčně): zřízení 4 900 Kč, provoz 1 490 Kč měsíčně, první měsíc provozu zdarma, výpověď kdykoli (https://nitiva.cz/ponuka/).
+- Odpovídač na stávající web: zřízení od 3 400 Kč, provoz 990 Kč měsíčně (https://nitiva.cz/ai-asistent-pro-web/).
+- AI telefonní asistent: zřízení 2 900 Kč, provoz od 490 Kč měsíčně jako doplněk k webu nebo sociálním sítím (https://nitiva.cz/ai-telefon/).
+- Slovensko – web s AI odpovedačom: 195 € jednorazovo a 60 € mesačne, prvý mesiac prevádzky zadarmo, nie som platca DPH (https://nitiva.cz/sk/).
+
+## Reference
+- [DINGOPET](https://www.dingopet.cz/): e-shop s potřebami pro zvířata v češtině i slovenštině, platební brána Comgate, B2B portál a chatovací asistent.
+- [Odborné tepovanie](https://odborne-tepovanie.sk/): nový web s kalkulačkou ceny, objednávkou a asistentem pro firmu na čištění sedaček a koberců z Bánoviec nad Bebravou (https://nitiva.cz/projekty/odborne-tepovanie/).
+- ODNESTO: platící klient, AI asistent na webu, třídění poptávek a automatické kroky od dotazu až po vyřízení.
 
 ## Poradna
 - [Co když AI chatbot nezná odpověď a kdy má chatbot smysl](https://nitiva.cz/poradna/kdy-ma-ai-chatbot-smysl/)
@@ -18,3 +31,7 @@
 
 ## Kontakt
 - [Nezávazná poptávka](https://nitiva.cz/#kontakt)
+- E-mail: milos@nitiva.cz
+
+## Podrobnosti
+- [llms-full.txt](https://nitiva.cz/llms-full.txt): podrobnější popis služeb, cen a postupu.

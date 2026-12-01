@@ -1,0 +1,57 @@
+# Nitiva – podrobný přehled pro AI asistenty
+
+> Nitiva je značka živnostníka Miloše Brisudy (IČO 29824125, Kubelíkova 1258/43, 130 00 Praha 3). Dělám weby, AI chatboty a asistenty, AI telefonního asistenta, správu sociálních sítí a automatizace v n8n pro malé firmy a živnostníky v Česku a na Slovensku. Komunikujete přímo se mnou, bez obchodníka a prostředníka. Ceny jsou konečné, nejsem plátce DPH.
+
+Kontakt: milos@nitiva.cz, formulář https://nitiva.cz/#kontakt. Jazyky: čeština, slovenština. Anglická verze: https://nitiva.cz/en/
+
+## Tvorba webu
+URL: https://nitiva.cz/tvorba-webu/
+- Cena: nový samostatný web od 3 900 Kč jednorázově. Přesnou cenu napíšu, až budu znát rozsah, takže před začátkem práce víte, kolik zaplatíte.
+- Co dostanete: jasné sdělení nahoře na stránce, formulář pro poptávky (zpráva přijde e-mailem), rychlé načítání a pohodlné zobrazení na mobilu, srozumitelné texty, základ pro Google (titulky, popisy, nadpisy, mapa webu, strukturovaná data), propojení se sociálními sítěmi nebo AI asistentem, jen když to dává smysl.
+- Postup: napíšete mi → domluvíme rozsah a termín (termín znáte předem) → web postavím, otestuji na mobilu a spustím. Ozvu se do druhého dne.
+- Upravím i stávající web (texty, strukturu, technické nastavení). Doménu a hosting pomůžu zařídit; co je v ceně a co se platí zvlášť, uvidíte předem v nabídce.
+- Pozice na Googlu nelze předem zaručit.
+
+## Balíček První dotaz (web + odpovídač + příspěvky)
+URL: https://nitiva.cz/ponuka/
+- Cena: zřízení 4 900 Kč jednorázově, provoz 1 490 Kč měsíčně. První měsíc provozu zdarma, výpověď kdykoli.
+- Obsahuje: jednostránkový web (služby, ceník, mapa, formulář), automatický odpovídač na opakované otázky nastavený podle vašich údajů, sjednocené údaje na webu, Firmy.cz a Facebooku, 8 hotových příspěvků měsíčně na Facebook a Instagram (vy jen schválíte), měsíční přehled dotazů.
+- Spuštění do 7 dnů od podkladů. Termíny a potvrzení objednávek zůstávají na vás; bez ověřeného propojení odpovídač volná místa nezná.
+- Reklamní rozpočet na Facebooku či Googlu se neplatí s námi, hradíte jej případně přímo vy.
+
+## Digitální AI asistent (odpovídač) na stávající web
+URL: https://nitiva.cz/ai-asistent-pro-web/
+- Cena: zřízení od 3 400 Kč, provoz 990 Kč měsíčně.
+- Odpovídá na časté dotazy i večer a o víkendu. Co neví, nevymýšlí a pošle vám to e-mailem.
+
+## AI chatbot pro web a e-shop
+URL: https://nitiva.cz/ai-chatbot/
+- Odpovídá na časté dotazy z informací, které schválíte, sbírá kontakt na zájemce a pošle ho e-mailem, a když si neví rady, předá dotaz člověku. Funguje v češtině a slovenštině.
+- Napojení na Instagram, Messenger a WhatsApp přes oficiální rozhraní Meta je možné podle nastavení účtu.
+- Postup: konzultace → nastavení odpovědí a pravidel → spuštění a ladění podle skutečných dotazů. Ukázkový asistent běží přímo na nitiva.cz.
+
+## AI telefonní asistent
+URL: https://nitiva.cz/ai-telefon/
+- Cena: jako doplněk k webu nebo sociálním sítím od 490 Kč měsíčně, plus jednorázové zřízení 2 900 Kč.
+- Přijme hovor, zjistí, co zákazník potřebuje a kdy mu vyhovuje kontakt, a pošle vám krátké shrnutí. Nic neslibuje, řekne jen, že se ozvete.
+
+## Správa sociálních sítí
+URL: https://nitiva.cz/socialni-site/
+- Obsahový plán, texty v češtině nebo slovenštině, jednotná grafika, pravidelné zveřejňování na Facebooku a Instagramu. Příspěvky vždy schválíte předem.
+- Počet sledujících ani poptávek nelze předem zaručit; garantuji pravidelnost, kvalitu a jasný postup.
+
+## Slovensko – web s AI odpovedačom
+URL: https://nitiva.cz/sk/
+- Cena: 195 € jednorazovo a 60 € mesačne (prevádzka webu, odpovedača a 8 príspevkov), prvý mesiac prevádzky zadarmo. Nie som platca DPH.
+- Spustenie do 7 dní od podkladov.
+
+## Reference
+- DINGOPET (https://www.dingopet.cz/): e-shop s potřebami pro zvířata v češtině i slovenštině, platební brána Comgate, B2B portál a chatovací asistent. Hodnocení: Petra Štíchová, DINGOPET.
+- Odborné tepovanie (https://odborne-tepovanie.sk/): firma Martina Petreka z Bánoviec nad Bebravou (čištění sedaček, koberců a matrací). Nový web s kalkulačkou ceny podle ceníku, objednávkou, formulářem pro velké zakázky a asistentem, který předá dopyt majiteli e-mailem. Případová studie: https://nitiva.cz/projekty/odborne-tepovanie/
+- ODNESTO: platící klient. AI asistent na webu, třídění poptávek a automatické kroky od dotazu až po vyřízení.
+
+## Poradna
+- https://nitiva.cz/poradna/kdy-ma-ai-chatbot-smysl/
+- https://nitiva.cz/poradna/faktury-bez-prepisovani/
+- https://nitiva.cz/poradna/automatizace-poptavek-z-webu/
+- Všechny články: https://nitiva.cz/poradna/
