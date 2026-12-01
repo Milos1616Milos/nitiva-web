@@ -36,5 +36,8 @@
 - [Nezávazná poptávka](https://nitiva.cz/#kontakt)
 - E-mail: milos@nitiva.cz
 
+## Záruka
+Hotový výsledek osobně zkontroluji. Pokud cokoli z dohodnutého rozsahu nebude do 30 dnů od předání fungovat, opravím to bez příplatku. Netýká se to změn způsobených třetí stranou (hosting, aktualizace pluginů, zásahy do webu jinou osobou).
+
 ## Podrobnosti
 - [llms-full.txt](https://nitiva.cz/llms-full.txt): podrobnější popis služeb, cen a postupu.

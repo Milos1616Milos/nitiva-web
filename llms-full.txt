@@ -54,6 +54,9 @@ URL: https://nitiva.cz/sk/
 - Samostatne: AI odpovedač na terajší web od 135 € a od 40 € mesačne; nový web pre malú firmu (jedna alebo pár strán) od 155 €; jednoduchá automatizácia (napríklad dopyt z formulára do e-mailu alebo tabuľky) od 115 €; 8 príspevkov na sociálne siete 60 € mesačne.
 - Spustenie do 7 dní od podkladov.
 
+## Záruka
+Hotový výsledek osobně zkontroluji. Pokud cokoli z dohodnutého rozsahu nebude do 30 dnů od předání fungovat, opravím to bez příplatku. Netýká se to změn způsobených třetí stranou (hosting, aktualizace pluginů, zásahy do webu jinou osobou).
+
 ## Reference
 - DINGOPET (https://www.dingopet.cz/): e-shop s potřebami pro zvířata v češtině i slovenštině, platební brána Comgate, B2B portál a chatovací asistent. Citace z webu: „Máme jeden celek: e-shop pro zákazníky, B2B portál pro prodejny a automatizace v pozadí. Feed z Německa každou hodinu hlídá dostupnost Nobby, na webu je asistent k produktům a dopravě a schválené články z Poradny jdou rovnou na e-shop. Od výběru produktu až po platbu a velkoobchodní objednávku to drží pohromadě.“ (Petra Štíchová, DINGOPET)
 - Odborné tepovanie (https://odborne-tepovanie.sk/): firma Martina Petreka z Bánoviec nad Bebravou (čištění sedaček, koberců a matrací). Nový web s kalkulačkou ceny podle ceníku, objednávkou, formulářem pro velké zakázky a asistentem, který předá poptávku majiteli e-mailem. Případová studie: https://nitiva.cz/projekty/odborne-tepovanie/
