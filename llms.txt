@@ -16,12 +16,15 @@
 - Balíček První dotaz (web, odpovídač a 8 příspěvků měsíčně): zřízení 4 900 Kč, provoz 1 490 Kč měsíčně, první měsíc provozu zdarma, výpověď kdykoli (https://nitiva.cz/ponuka/).
 - Odpovídač na stávající web: zřízení od 3 400 Kč, provoz 990 Kč měsíčně (https://nitiva.cz/ai-asistent-pro-web/).
 - AI telefonní asistent: zřízení 2 900 Kč, provoz od 490 Kč měsíčně jako doplněk k webu nebo sociálním sítím (https://nitiva.cz/ai-telefon/).
+- Jednoduchá automatizace (např. poptávka z formuláře do e-mailu nebo tabulky): od 2 900 Kč jednorázově (https://nitiva.cz/).
+- 8 příspěvků na sociální sítě měsíčně: od 1 490 Kč měsíčně (https://nitiva.cz/).
 - Slovensko – web s AI odpovedačom: 195 € jednorazovo a 60 € mesačne, prvý mesiac prevádzky zadarmo, nie som platca DPH (https://nitiva.cz/sk/).
+- Slovensko – samostatne: AI odpovedač na terajší web od 135 € a od 40 € mesačne, nový web od 155 €, jednoduchá automatizácia od 115 €, 8 príspevkov na sociálne siete 60 € mesačne (https://nitiva.cz/sk/).
 
 ## Reference
 - [DINGOPET](https://www.dingopet.cz/): e-shop s potřebami pro zvířata v češtině i slovenštině, platební brána Comgate, B2B portál a chatovací asistent.
 - [Odborné tepovanie](https://odborne-tepovanie.sk/): nový web s kalkulačkou ceny, objednávkou a asistentem pro firmu na čištění sedaček a koberců z Bánoviec nad Bebravou (https://nitiva.cz/projekty/odborne-tepovanie/).
-- ODNESTO: platící klient, AI asistent na webu, třídění poptávek a automatické kroky od dotazu až po vyřízení.
+- ODNESTO: AI asistent na odnesto.cz (https://odnesto.cz/).
 
 ## Poradna
 - [Co když AI chatbot nezná odpověď a kdy má chatbot smysl](https://nitiva.cz/poradna/kdy-ma-ai-chatbot-smysl/)
@@ -32,6 +35,9 @@
 ## Kontakt
 - [Nezávazná poptávka](https://nitiva.cz/#kontakt)
 - E-mail: milos@nitiva.cz
+
+## Záruka
+Hotový výsledek osobně zkontroluji. Pokud cokoli z dohodnutého rozsahu nebude do 30 dnů od předání fungovat, opravím to bez příplatku. Netýká se to změn způsobených třetí stranou (hosting, aktualizace pluginů, zásahy do webu jinou osobou).
 
 ## Podrobnosti
 - [llms-full.txt](https://nitiva.cz/llms-full.txt): podrobnější popis služeb, cen a postupu.

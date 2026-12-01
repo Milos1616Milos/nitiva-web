@@ -2,7 +2,15 @@
 
 > Nitiva je značka živnostníka Miloše Brisudy (IČO 29824125, Kubelíkova 1258/43, 130 00 Praha 3). Dělám weby, AI chatboty a asistenty, AI telefonního asistenta, správu sociálních sítí a automatizace v n8n pro malé firmy a živnostníky v Česku a na Slovensku. Komunikujete přímo se mnou, bez obchodníka a prostředníka. Ceny jsou konečné, nejsem plátce DPH.
 
-Kontakt: milos@nitiva.cz, formulář https://nitiva.cz/#kontakt. Jazyky: čeština, slovenština. Anglická verze: https://nitiva.cz/en/
+Kontakt: milos@nitiva.cz, formulář je na https://nitiva.cz/#kontakt
+Jazyky: čeština, slovenština. Anglická verze: https://nitiva.cz/en/
+
+## Služby samostatně (z úvodní stránky)
+URL: https://nitiva.cz/
+- Odpovídač na stávající web: od 3 400 Kč zřízení a 990 Kč měsíčně.
+- Nový web pro malou firmu (jedna nebo pár stránek): od 3 900 Kč jednorázově.
+- Jednoduchá automatizace (třeba poptávka z formuláře rovnou do e-mailu nebo tabulky): od 2 900 Kč jednorázově.
+- 8 příspěvků na sociální sítě měsíčně: od 1 490 Kč měsíčně.
 
 ## Tvorba webu
 URL: https://nitiva.cz/tvorba-webu/
@@ -43,12 +51,16 @@ URL: https://nitiva.cz/socialni-site/
 ## Slovensko – web s AI odpovedačom
 URL: https://nitiva.cz/sk/
 - Cena: 195 € jednorazovo a 60 € mesačne (prevádzka webu, odpovedača a 8 príspevkov), prvý mesiac prevádzky zadarmo. Nie som platca DPH.
+- Samostatne: AI odpovedač na terajší web od 135 € a od 40 € mesačne; nový web pre malú firmu (jedna alebo pár strán) od 155 €; jednoduchá automatizácia (napríklad dopyt z formulára do e-mailu alebo tabuľky) od 115 €; 8 príspevkov na sociálne siete 60 € mesačne.
 - Spustenie do 7 dní od podkladov.
 
+## Záruka
+Hotový výsledek osobně zkontroluji. Pokud cokoli z dohodnutého rozsahu nebude do 30 dnů od předání fungovat, opravím to bez příplatku. Netýká se to změn způsobených třetí stranou (hosting, aktualizace pluginů, zásahy do webu jinou osobou).
+
 ## Reference
-- DINGOPET (https://www.dingopet.cz/): e-shop s potřebami pro zvířata v češtině i slovenštině, platební brána Comgate, B2B portál a chatovací asistent. Hodnocení: Petra Štíchová, DINGOPET.
-- Odborné tepovanie (https://odborne-tepovanie.sk/): firma Martina Petreka z Bánoviec nad Bebravou (čištění sedaček, koberců a matrací). Nový web s kalkulačkou ceny podle ceníku, objednávkou, formulářem pro velké zakázky a asistentem, který předá dopyt majiteli e-mailem. Případová studie: https://nitiva.cz/projekty/odborne-tepovanie/
-- ODNESTO: platící klient. AI asistent na webu, třídění poptávek a automatické kroky od dotazu až po vyřízení.
+- DINGOPET (https://www.dingopet.cz/): e-shop s potřebami pro zvířata v češtině i slovenštině, platební brána Comgate, B2B portál a chatovací asistent. Citace z webu: „Máme jeden celek: e-shop pro zákazníky, B2B portál pro prodejny a automatizace v pozadí. Feed z Německa každou hodinu hlídá dostupnost Nobby, na webu je asistent k produktům a dopravě a schválené články z Poradny jdou rovnou na e-shop. Od výběru produktu až po platbu a velkoobchodní objednávku to drží pohromadě.“ (Petra Štíchová, DINGOPET)
+- Odborné tepovanie (https://odborne-tepovanie.sk/): firma Martina Petreka z Bánoviec nad Bebravou (čištění sedaček, koberců a matrací). Nový web s kalkulačkou ceny podle ceníku, objednávkou, formulářem pro velké zakázky a asistentem, který předá poptávku majiteli e-mailem. Případová studie: https://nitiva.cz/projekty/odborne-tepovanie/
+- ODNESTO: AI asistent na odnesto.cz (https://odnesto.cz/).
 
 ## Poradna
 - https://nitiva.cz/poradna/kdy-ma-ai-chatbot-smysl/
