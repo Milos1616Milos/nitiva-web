@@ -369,3 +369,9 @@ main video,main iframe{max-width:100%;height:auto}
 .article-meta>*+*::before,.tags>*+*::before{content:", "}
 .tags span{border:0!important;padding:0!important;background:none!important;color:var(--muted)!important}
 .shot{border-color:var(--line)!important}
+.ic{display:none}
+.wrap.faq{max-width:var(--wrap);display:block}
+.wrap.faq details{max-width:65ch}
+main li>b:first-child,main li>strong:first-child,main p>strong:first-child,main p>b:first-child{font-weight:inherit}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px var(--colgap)}
+.card h3{margin-top:0}
