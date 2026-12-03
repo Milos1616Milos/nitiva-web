@@ -155,7 +155,7 @@
     s.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_ID;
     (document.head || document.documentElement).appendChild(s);
     gtag('js', new Date());
-    gtag('config', GA_ID);
+    gtag('config', GA_ID, { allow_google_signals: false });
   }
 
   function revokeGa() {
