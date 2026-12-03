@@ -175,6 +175,10 @@
     if (clarityStarted && typeof window.clarity === 'function') {
       try { window.clarity('consent', true); } catch (e) {}
     }
+    if (gaStarted) {
+      gtag('consent', 'update', { analytics_storage: 'granted' });
+      gtag('event', 'page_view');
+    }
   }
 
   function revokePixel() {
@@ -202,7 +206,7 @@
     if (isEnglish()) {
       return {
         label: 'Cookie consent',
-        body: 'We turn on marketing and analytics cookies (Meta Pixel, Microsoft Clarity and Google Analytics) only if you accept them. They measure how well our ads work, how many people visit, and help improve the site. Without consent they stay off, and we do not send form details to Meta.',
+        body: 'We turn on marketing and analytics cookies (Meta Pixel, Microsoft Clarity and Google Analytics) only if you accept them. They measure how well our ads work and how many people visit, and they help improve the site. Without consent they stay off, and we do not send form details to Meta.',
         details: ' Details: ',
         policy: 'Privacy policy',
         policyHref: '/en/privacy/',
@@ -218,13 +222,13 @@
     if (isSlovak()) {
       return {
         label: 'Súhlas s cookies',
-        body: 'Marketingové a analytické cookies (Meta Pixel, Microsoft Clarity a Google Analytics) zapnem, len keď ich prijmete. Slúžia na meranie účinnosti reklamy a návštevnosti a na zlepšenie webu. Bez súhlasu sa nespustia a údaje z formulárov do Meta neposielame.',
+        body: 'Marketingové a analytické cookies (Meta Pixel, Microsoft Clarity a Google Analytics) zapnem, len keď ich prijmete. Slúžia na meranie účinnosti reklamy a návštevnosti a na zlepšenie webu. Bez súhlasu sa nespustia a údaje z formulárov do Mety neposielam.',
         details: ' Podrobnosti: ',
         policy: 'Zásady ochrany osobných údajov',
         policyHref: '/sk/ochrana-osobnych-udajov/',
         accept: 'Prijať',
         reject: 'Odmietnuť',
-        short: 'Meta Pixel, Clarity a Google Analytics merajú reklamu a návštevnosť, zapnem ich len s vaším súhlasom. ',
+        short: 'Meta Pixel, Clarity a Google Analytics merajú reklamu a návštevnosť, zapnem ich len s\u00a0vaším súhlasom. ',
         policyShort: 'Podrobnosti',
         settings: 'Nastavenie cookies',
         accepted: 'Aktuálna voľba: prijaté.',
@@ -233,7 +237,7 @@
     }
     return {
       label: 'Souhlas s cookies',
-      body: 'Marketingové a analytické cookies (Meta Pixel, Microsoft Clarity a Google Analytics) zapnu jen když je přijmete. Slouží k měření účinnosti reklamy a návštěvnosti a ke zlepšení webu. Bez souhlasu se nespustí a do Meta neposíláme údaje z formulářů.',
+      body: 'Marketingové a analytické cookies (Meta Pixel, Microsoft Clarity a Google Analytics) zapnu, jen když je přijmete. Slouží k měření účinnosti reklamy a návštěvnosti a ke zlepšení webu. Bez souhlasu se nespustí a do Meta neposílám údaje z formulářů.',
       details: ' Podrobnosti: ',
       policy: 'Zásady ochrany osobních údajů',
       policyHref: '/ochrana-osobnich-udaju/',
