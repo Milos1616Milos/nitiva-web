@@ -185,7 +185,8 @@ assert.strictEqual(emptySlot.children.length, 0);
 assert.strictEqual(emptyDoc.body.children.length, 0);
 
 function read(rel) {
-  return fs.readFileSync(path.join(__dirname, '..', rel), 'utf8');
+  // Pages use non-breaking spaces after one-letter words (k&nbsp;odpovědi); compare text with plain spaces.
+  return fs.readFileSync(path.join(__dirname, '..', rel), 'utf8').replace(/&nbsp;|\u00a0/g, ' ');
 }
 
 function assertContactWebsiteField(html, payloadSnippet) {
@@ -217,7 +218,7 @@ var offer = read('ponuka/index.html');
 var consent = read('consent.js');
 var visit = read('visit.js');
 
-assert.ok(home.indexOf('grid-template-areas:"slip" "letter" "ticket"') !== -1);
+assert.ok(home.indexOf('id="kontrola"') !== -1 && home.indexOf('id="checkForm"') !== -1);
 assert.ok(home.indexOf('E-mail nebo telefon') !== -1);
 assert.ok(home.indexOf('name="consent"') === -1);
 assert.ok(home.indexOf('getElementById(\'cc\')') === -1);
