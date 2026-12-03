@@ -57,7 +57,7 @@ assert.ok(!/97\s*&nbsp;€/.test(sk) && !/97\s*€/.test(sk), 'sk has no 97 € 
 
 var objednat = read('objednat/index.html');
 assert.ok(objednat.indexOf('MCGKTSP2LCCA8') !== -1, 'regular 2 450 Kč PayPal button stays');
-assert.ok(objednat.indexOf('Zaplatit zálohu 2 450 Kč') !== -1, 'regular deposit button label stays');
+assert.ok(objednat.replace(/&nbsp;|\u00a0/g, ' ').indexOf('Zaplatit zálohu 2 450 Kč') !== -1, 'regular deposit button label stays');
 assert.ok(objednat.indexOf('Balíček První dotaz') !== -1, 'regular package stays');
 
 var llms = read('llms.txt') + read('llms-full.txt');
