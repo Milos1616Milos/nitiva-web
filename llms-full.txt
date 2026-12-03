@@ -3,7 +3,7 @@
 > Nitiva je značka živnostníka Miloše Brisudy (IČO 29824125, Kubelíkova 1258/43, 130 00 Praha 3). Dělám weby, AI chatboty a asistenty, AI telefonního asistenta, správu sociálních sítí a automatizace v n8n pro malé firmy a živnostníky v Česku a na Slovensku. Komunikujete přímo se mnou, bez obchodníka a prostředníka. Ceny jsou konečné, nejsem plátce DPH.
 
 Kontakt: milos@nitiva.cz, formulář je na https://nitiva.cz/#kontakt
-Jazyky: čeština, slovenština. Anglická verze: https://nitiva.cz/en/
+Jazyky: čeština, slovenština. Anglická verze: https://nitiva.cz/en/ (ceny jsou tam v eurech, stejné jako na slovenské verzi)
 
 ## Služby samostatně (z úvodní stránky)
 URL: https://nitiva.cz/
@@ -66,4 +66,9 @@ Hotový výsledek osobně zkontroluji. Pokud cokoli z dohodnutého rozsahu nebud
 - https://nitiva.cz/poradna/kdy-ma-ai-chatbot-smysl/
 - https://nitiva.cz/poradna/faktury-bez-prepisovani/
 - https://nitiva.cz/poradna/automatizace-poptavek-z-webu/
+- https://nitiva.cz/poradna/kontrolni-seznam-webu-pred-spustenim/
+- https://nitiva.cz/poradna/podklady-pro-ai-asistenta/
+- https://nitiva.cz/poradna/eshop-odpovedi-zakaznikum-24-7/
+- https://nitiva.cz/poradna/online-rezervace-pro-sluzby/
+- https://nitiva.cz/poradna/poptavky-mimo-pracovni-dobu/
 - Všechny články: https://nitiva.cz/poradna/

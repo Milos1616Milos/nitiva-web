@@ -9,7 +9,8 @@
 - [AI telefonní asistent](https://nitiva.cz/ai-telefon/): přijme hovor a pošle vám krátké shrnutí.
 - [Správa sociálních sítí](https://nitiva.cz/socialni-site/)
 - [Web a AI odpovídač po slovensky](https://nitiva.cz/sk/): pro firmy na Slovensku, ceny v eurech (viz níže).
-- [English version](https://nitiva.cz/en/)
+- [English version](https://nitiva.cz/en/): ceny jsou tam uvedeny v eurech, stejné jako na slovenské verzi.
+- [Projekty a ukázky](https://nitiva.cz/ukazky/): reference a označené ukázky.
 
 ## Ceny (konečné, nejsem plátce DPH)
 - Samostatný nový web: od 3 900 Kč jednorázově (https://nitiva.cz/tvorba-webu/).
@@ -30,6 +31,11 @@
 - [Co když AI chatbot nezná odpověď a kdy má chatbot smysl](https://nitiva.cz/poradna/kdy-ma-ai-chatbot-smysl/)
 - [Kontrola přijatých faktur bez přepisování](https://nitiva.cz/poradna/faktury-bez-prepisovani/)
 - [Automatizace poptávek z webu](https://nitiva.cz/poradna/automatizace-poptavek-z-webu/)
+- [Kontrolní seznam webu malé firmy před spuštěním](https://nitiva.cz/poradna/kontrolni-seznam-webu-pred-spustenim/)
+- [Jak připravit podklady pro AI asistenta, aby si nevymýšlel](https://nitiva.cz/poradna/podklady-pro-ai-asistenta/)
+- [E-shop: jak odpovídat zákazníkům 24/7](https://nitiva.cz/poradna/eshop-odpovedi-zakaznikum-24-7/)
+- [Online rezervace pro salon a služby](https://nitiva.cz/poradna/online-rezervace-pro-sluzby/)
+- [Poptávky mimo pracovní dobu](https://nitiva.cz/poradna/poptavky-mimo-pracovni-dobu/)
 - [Všechny články](https://nitiva.cz/poradna/)
 
 ## Kontakt

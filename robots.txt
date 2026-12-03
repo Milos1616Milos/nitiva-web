@@ -2,4 +2,23 @@ User-agent: *
 Allow: /
 Disallow: /demo/
 
+# Vyhledávače a AI nástroje s odpověďmi (citace a doporučení): povoleno
+User-agent: Googlebot
+User-agent: Bingbot
+User-agent: Google-Extended
+User-agent: Applebot
+User-agent: Applebot-Extended
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: DuckAssistBot
+User-agent: MistralAI-User
+Allow: /
+Disallow: /demo/
+
 Sitemap: https://nitiva.cz/sitemap.xml
