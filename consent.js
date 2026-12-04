@@ -202,6 +202,34 @@
     trackGa('generate_lead', params);
   };
 
+  function contactClick(href) {
+    var value = href || '';
+    var lower = value.toLowerCase();
+    var kind = '';
+    var domain = '';
+    var host = '';
+    if (lower.indexOf('mailto:') === 0) {
+      kind = 'email';
+      domain = 'mailto';
+    } else if (lower.indexOf('tel:') === 0) {
+      kind = 'phone';
+      domain = 'tel';
+    } else {
+      try { host = new URL(value, location.href).hostname.toLowerCase(); } catch (e) { host = ''; }
+      if (host === 'wa.me' || host.slice(-6) === '.wa.me' || host === 'api.whatsapp.com' || host === 'web.whatsapp.com') {
+        kind = 'whatsapp';
+        domain = host;
+      }
+    }
+    if (!kind) return null;
+    return {
+      link_url: value.split('#')[0].split('?')[0],
+      link_domain: domain,
+      outbound: kind === 'whatsapp',
+      contact_method: kind
+    };
+  }
+
   document.addEventListener('click', function (event) {
     var el = event.target;
     if (!el) return;
@@ -209,15 +237,9 @@
     if (!el || !el.closest) return;
     var link = el.closest('a[href]');
     if (!link) return;
-    var href = link.getAttribute('href') || '';
-    var kind = href.indexOf('mailto:') === 0 ? 'email' : href.indexOf('tel:') === 0 ? 'phone' : '';
-    if (!kind) return;
-    trackGa('click', {
-      link_url: href.split('#')[0].split('?')[0],
-      link_domain: kind === 'email' ? 'mailto' : 'tel',
-      outbound: false,
-      contact_method: kind
-    });
+    var params = contactClick(link.getAttribute('href') || '');
+    if (!params) return;
+    trackGa('click', params);
   }, true);
 
   function grantAgain() {
