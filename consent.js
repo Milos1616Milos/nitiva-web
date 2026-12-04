@@ -13,16 +13,23 @@
   var clarityStarted = false;
   var pageViewSent = false;
   var banner = null;
-
-  // Google Consent Mode v2: everything denied until the visitor accepts.
-  window.dataLayer = window.dataLayer || [];
-  function gtag() { window.dataLayer.push(arguments); }
-  gtag('consent', 'default', {
+  var CONSENT_DENIED = {
     analytics_storage: 'denied',
     ad_storage: 'denied',
     ad_user_data: 'denied',
-    ad_personalization: 'denied'
-  });
+    ad_personalization: 'denied',
+    functionality_storage: 'denied',
+    personalization_storage: 'denied',
+    security_storage: 'denied'
+  };
+
+  // Block GA hits and the _ga cookie until analytics consent is granted.
+  window['ga-disable-' + GA_ID] = true;
+  window.dataLayer = window.dataLayer || [];
+  function gtag() { window.dataLayer.push(arguments); }
+  // Consent Mode v2: every storage type denied before any gtag('config').
+  gtag('consent', 'default', CONSENT_DENIED);
+  gtag('set', 'ads_data_redaction', true);
 
   function isEnglish() {
     var path = location.pathname || '/';
@@ -146,23 +153,72 @@
     clearClarityCookies();
   }
 
-  function loadGa() {
-    if (readChoice() !== 'accepted' || gaStarted) return;
-    gaStarted = true;
+  function loadGa(resendPageView) {
+    if (readChoice() !== 'accepted') return;
+    window['ga-disable-' + GA_ID] = false;
     gtag('consent', 'update', { analytics_storage: 'granted' });
+    if (gaStarted) {
+      if (resendPageView) gtag('event', 'page_view');
+      return;
+    }
+    gaStarted = true;
     var s = document.createElement('script');
     s.async = true;
     s.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_ID;
     (document.head || document.documentElement).appendChild(s);
     gtag('js', new Date());
-    gtag('config', GA_ID, { allow_google_signals: false });
+    gtag('config', GA_ID, {
+      allow_google_signals: false,
+      allow_ad_personalization_signals: false
+    });
   }
 
   function revokeGa() {
-    gtag('consent', 'update', { analytics_storage: 'denied' });
+    window['ga-disable-' + GA_ID] = true;
+    gtag('consent', 'update', {
+      analytics_storage: 'denied',
+      ad_storage: 'denied',
+      ad_user_data: 'denied',
+      ad_personalization: 'denied',
+      functionality_storage: 'denied',
+      personalization_storage: 'denied',
+      security_storage: 'denied'
+    });
     expireCookie('_ga');
     expireCookie('_ga_' + GA_ID.replace('G-', ''));
+    expireCookie('_gid');
+    expireCookie('_gat');
   }
+
+  function trackGa(name, params) {
+    if (readChoice() !== 'accepted') return;
+    loadGa(false);
+    gtag('event', name, params || {});
+  }
+
+  window.nitivaTrackLead = function (formId) {
+    var params = {};
+    if (formId) params.form_id = String(formId).replace(/[^a-z0-9_-]/gi, '').slice(0, 40);
+    trackGa('generate_lead', params);
+  };
+
+  document.addEventListener('click', function (event) {
+    var el = event.target;
+    if (!el) return;
+    if (el.nodeType !== 1) el = el.parentElement;
+    if (!el || !el.closest) return;
+    var link = el.closest('a[href]');
+    if (!link) return;
+    var href = link.getAttribute('href') || '';
+    var kind = href.indexOf('mailto:') === 0 ? 'email' : href.indexOf('tel:') === 0 ? 'phone' : '';
+    if (!kind) return;
+    trackGa('click', {
+      link_url: href.split('#')[0].split('?')[0],
+      link_domain: kind === 'email' ? 'mailto' : 'tel',
+      outbound: false,
+      contact_method: kind
+    });
+  }, true);
 
   function grantAgain() {
     if (pixelStarted && typeof window.fbq === 'function') {
@@ -174,10 +230,6 @@
     }
     if (clarityStarted && typeof window.clarity === 'function') {
       try { window.clarity('consent', true); } catch (e) {}
-    }
-    if (gaStarted) {
-      gtag('consent', 'update', { analytics_storage: 'granted' });
-      gtag('event', 'page_view');
     }
   }
 
@@ -380,7 +432,7 @@
       grantAgain();
       loadPixel();
       loadClarity();
-      loadGa();
+      loadGa(true);
     } else {
       revokePixel();
       revokeClarity();

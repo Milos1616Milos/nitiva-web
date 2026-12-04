@@ -263,7 +263,7 @@
   btn.disabled=true;
   fetch(API+'nitiva-handoff',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(d)})
    .then(function(res){return res.json().then(function(body){return {ok:!!res.ok,body:body};},function(){return {ok:false,body:null};});})
-   .then(function(res){var r=res.body;if(res.ok&&r&&r.ok){if(id&&window.nitivaFireLead)window.nitivaFireLead('kontakt',id);f.reset();show(forms.contactThanks(d.phone?'phone':'email'),'ok');}else{show('Odeslání se nepodařilo. Napište mi prosím na milos@nitiva.cz.','err');}})
+   .then(function(res){var r=res.body;if(res.ok&&r&&r.ok){if(id&&window.nitivaFireLead)window.nitivaFireLead('kontakt',id);if(window.nitivaTrackLead)window.nitivaTrackLead('contact');f.reset();show(forms.contactThanks(d.phone?'phone':'email'),'ok');}else{show('Odeslání se nepodařilo. Napište mi prosím na milos@nitiva.cz.','err');}})
    .catch(function(){show('Odeslání se nepodařilo. Napište mi prosím na milos@nitiva.cz.','err');})
    .then(function(){btn.disabled=false;});
  });

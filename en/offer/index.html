@@ -259,7 +259,7 @@
   btn.disabled=true;
   fetch(API+'nitiva-handoff',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(d)})
    .then(function(res){return res.json().then(function(body){return {ok:!!res.ok,body:body};},function(){return {ok:false,body:null};});})
-   .then(function(res){var r=res.body;if(res.ok&&r&&r.ok){if(metaId&&window.nitivaFireLead)window.nitivaFireLead('kontakt',metaId);f.reset();show('Thank you, your message has been sent. I will reply by e-mail.','ok');}else{show('Sending failed. Please write to me at milos@nitiva.cz.','err');}})
+   .then(function(res){var r=res.body;if(res.ok&&r&&r.ok){if(metaId&&window.nitivaFireLead)window.nitivaFireLead('kontakt',metaId);if(window.nitivaTrackLead)window.nitivaTrackLead('contact');f.reset();show('Thank you, your message has been sent. I will reply by e-mail.','ok');}else{show('Sending failed. Please write to me at milos@nitiva.cz.','err');}})
    .catch(function(){show('Sending failed. Please write to me at milos@nitiva.cz.','err');})
    .then(function(){btn.disabled=false;});
  });

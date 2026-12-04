@@ -163,7 +163,7 @@
   btn.disabled=true;
   fetch('https://n8n.178-105-83-205.sslip.io/webhook/nitiva-handoff',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(d)})
    .then(function(res){return res.json().then(function(body){return {ok:!!res.ok,body:body};},function(){return {ok:false,body:null};});})
-   .then(function(res){var r=res.body;if(res.ok&&r&&r.ok){if(metaId&&window.nitivaFireLead)window.nitivaFireLead('objednavka',metaId);f.reset();show('Děkuji, objednávka je odeslána. Potvrzení a případný platební odkaz na zálohu vám pošlu e-mailem.','ok');}else{show('Odeslání se nepodařilo. Napište mi prosím na milos@nitiva.cz.','err');}})
+   .then(function(res){var r=res.body;if(res.ok&&r&&r.ok){if(metaId&&window.nitivaFireLead)window.nitivaFireLead('objednavka',metaId);if(window.nitivaTrackLead)window.nitivaTrackLead('inquiry');f.reset();show('Děkuji, objednávka je odeslána. Potvrzení a případný platební odkaz na zálohu vám pošlu e-mailem.','ok');}else{show('Odeslání se nepodařilo. Napište mi prosím na milos@nitiva.cz.','err');}})
    .catch(function(){show('Odeslání se nepodařilo. Napište mi prosím na milos@nitiva.cz.','err');})
    .then(function(){btn.disabled=false;});
  });
