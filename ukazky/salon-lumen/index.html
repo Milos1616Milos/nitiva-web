@@ -30,8 +30,6 @@
   --paper:#f4efe6;
   --paper-2:#ebe4d8;
   --sand:#e2d8c8;
-  --clay:#a85b3c;
-  --clay-d:#81442c;
   --mute:#6e665c;
   --line:rgba(28,24,20,.10);
   --line-2:rgba(28,24,20,.18);
@@ -51,7 +49,7 @@ body{
 img{display:block;max-width:100%;height:auto}
 a{color:inherit}
 button,input,select,textarea{font:inherit}
-::selection{background:rgba(168,91,60,.22)}
+::selection{background:rgba(28,24,20,.18)}
 
 .serif{font-family:"Bodoni Moda",Georgia,serif}
 .wrap{max-width:var(--max);margin:0 auto;padding:0 calc(var(--g)*3)}
@@ -63,8 +61,8 @@ button,input,select,textarea{font:inherit}
   font-size:11px;letter-spacing:.14em;text-transform:uppercase;
   text-align:center;padding:calc(var(--g)*1.25) calc(var(--g)*2);font-weight:500;
 }
-.demo-bar a{color:#efc4a8;text-decoration:none;border-bottom:1px solid rgba(239,196,168,.35)}
-.demo-bar a:hover{border-bottom-color:#efc4a8}
+.demo-bar a{color:var(--paper);text-decoration:none;border-bottom:1px solid rgba(244,239,230,.45)}
+.demo-bar a:hover{border-bottom-color:var(--paper)}
 
 /* NAV */
 .nav{
@@ -75,7 +73,7 @@ button,input,select,textarea{font:inherit}
   font-family:"Bodoni Moda",serif;font-size:26px;font-weight:600;
   letter-spacing:-.02em;text-decoration:none;line-height:1;
 }
-.logo em{font-style:italic;font-weight:400;color:var(--clay);padding-left:2px}
+.logo em{font-style:italic;font-weight:400;color:var(--mute);padding-left:2px}
 .nav-links{display:flex;align-items:center;gap:calc(var(--g)*3)}
 .nav-links a{
   text-decoration:none;font-size:13px;font-weight:500;color:var(--mute);
@@ -90,13 +88,15 @@ button,input,select,textarea{font:inherit}
   padding:12px 20px;border:1px solid var(--ink);border-radius:999px;cursor:pointer;
   transition:background .25s var(--ease),color .25s var(--ease),border-color .25s var(--ease),transform .2s var(--ease);
 }
-.btn:hover{background:var(--clay-d);border-color:var(--clay-d);transform:translateY(-1px)}
+.btn:hover{background:var(--ink-2);border-color:var(--ink-2);transform:translateY(-1px)}
+.btn:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
 .btn:active{transform:none}
 .btn.ghost{background:transparent;color:var(--ink);border-color:var(--line-2)}
 .btn.ghost:hover{border-color:var(--ink);background:transparent;transform:translateY(-1px)}
-.btn.clay{background:var(--clay);border-color:var(--clay);color:#fff}
-.btn.clay:hover{background:var(--clay-d);border-color:var(--clay-d)}
 .btn.sm{padding:10px 16px;font-size:12px}
+.nav-links a.btn{color:var(--paper)}
+.nav-links a.btn:hover{color:var(--paper);background:var(--ink-2);border-color:var(--ink-2)}
+.nav-links a.btn:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
 
 /* HERO */
 .hero{
@@ -117,9 +117,9 @@ button,input,select,textarea{font:inherit}
 .eyebrow{
   display:inline-flex;align-items:center;gap:10px;
   font-size:11px;font-weight:500;letter-spacing:.18em;text-transform:uppercase;
-  color:var(--clay);margin:0 0 calc(var(--g)*2.5);
+  color:var(--mute);margin:0 0 calc(var(--g)*2.5);
 }
-.eyebrow:before{content:"";width:24px;height:1px;background:var(--clay)}
+.eyebrow:before{content:"";width:24px;height:1px;background:var(--mute)}
 .hero h1{
   font-family:"Bodoni Moda",serif;font-weight:500;font-style:italic;
   font-size:clamp(40px,5.2vw,56px);line-height:1.12;letter-spacing:-.03em;
@@ -155,7 +155,7 @@ button,input,select,textarea{font:inherit}
 }
 .hours h3{
   margin:0 0 calc(var(--g)*2);font-size:11px;letter-spacing:.16em;text-transform:uppercase;
-  color:#efc4a8;font-weight:500;
+  color:var(--paper);font-weight:500;
 }
 .hours dl{margin:0;display:grid;grid-template-columns:1fr auto;gap:10px 20px;font-size:14px}
 .hours dt{color:#c4b9ab;font-weight:300}.hours dd{margin:0;text-align:right;font-weight:500}
@@ -176,7 +176,7 @@ button,input,select,textarea{font:inherit}
 /* Divider ornament */
 .orn{
   display:flex;align-items:center;justify-content:center;gap:14px;
-  color:var(--clay);margin:0 0 calc(var(--g)*4);
+  color:var(--mute);margin:0 0 calc(var(--g)*4);
 }
 .orn svg{display:block}
 .orn:before,.orn:after{content:"";height:1px;width:48px;background:var(--line-2)}
@@ -210,7 +210,7 @@ button,input,select,textarea{font:inherit}
 .services-side h2{max-width:12ch}
 .note{
   margin-top:calc(var(--g)*3);padding:calc(var(--g)*2.5);
-  background:var(--paper-2);border-radius:2px;border-left:2px solid var(--clay);
+  background:var(--paper-2);border-radius:2px;border-left:2px solid var(--ink);
   font-size:13px;color:var(--mute);font-weight:300;line-height:1.55;
 }
 .menu{border-top:1px solid var(--ink)}
@@ -219,7 +219,7 @@ button,input,select,textarea{font:inherit}
   padding:calc(var(--g)*2.5) 0;border-bottom:1px solid var(--line);
   align-items:baseline;transition:background .2s var(--ease);
 }
-.menu-row:hover{background:rgba(168,91,60,.04);margin:0 -12px;padding-left:12px;padding-right:12px}
+.menu-row:hover{background:rgba(28,24,20,.04);margin:0 -12px;padding-left:12px;padding-right:12px}
 .menu-row h3{margin:0;font-size:16px;font-weight:500;letter-spacing:-.01em}
 .menu-row p{margin:6px 0 0;font-size:13px;color:var(--mute);font-weight:300;max-width:42ch;line-height:1.5}
 .menu-row .price{
@@ -242,7 +242,7 @@ button,input,select,textarea{font:inherit}
 .member:hover img{transform:scale(1.04)}
 .member .bio{padding:calc(var(--g)*2.5)}
 .member h3{margin:0 0 4px;font-family:"Bodoni Moda",serif;font-size:24px;font-weight:500;letter-spacing:-.02em}
-.member .role{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--clay);margin-bottom:calc(var(--g)*1.5);font-weight:500}
+.member .role{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);margin-bottom:calc(var(--g)*1.5);font-weight:500}
 .member p{margin:0;font-size:13px;color:var(--mute);font-weight:300;line-height:1.55}
 
 /* NÁVŠTĚVA */
@@ -251,7 +251,7 @@ button,input,select,textarea{font:inherit}
 .prose{max-width:60ch}
 .prose p{margin:0 0 1.15em;font-size:17px;line-height:1.72;font-weight:300;color:var(--ink)}
 .prose p:last-child{margin-bottom:0}
-.prose strong{font-family:"Bodoni Moda",serif;font-weight:500;font-size:1.12em;color:var(--clay-d);margin-right:.25em}
+.prose strong{font-family:"Bodoni Moda",serif;font-weight:500;font-size:1.12em;color:var(--ink);margin-right:.25em}
 
 /* VISIT */
 .visit{display:grid;grid-template-columns:1fr 1fr;gap:calc(var(--g)*5);align-items:start}
@@ -259,8 +259,9 @@ button,input,select,textarea{font:inherit}
 .where{background:var(--paper-2);border:1px solid var(--line);border-radius:2px;padding:calc(var(--g)*5) calc(var(--g)*4)}
 .where-addr{font-family:"Bodoni Moda",serif;font-size:clamp(30px,3.4vw,42px);font-weight:500;line-height:1.14;letter-spacing:-.02em;margin:0 0 18px;color:var(--ink)}
 .where-note{margin:0 0 24px;max-width:36ch;font-size:15px;line-height:1.6;font-weight:300;color:var(--mute)}
-.where-link{display:inline-block;font-size:14px;font-weight:500;color:var(--clay-d);text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:2px}
-.where-link:hover{color:var(--clay)}
+.where-link{display:inline-block;font-size:14px;font-weight:500;color:var(--ink);text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:2px}
+.where-link:hover{color:var(--ink-2)}
+.where-link:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
 .where .fine{margin-top:28px;padding-top:14px;border-top:1px solid var(--line)}
 .fine{margin:10px 0 0;font-size:12px;color:var(--mute);font-weight:300}
 .contact-block .addr{margin:0 0 calc(var(--g)*3);color:var(--mute);font-weight:300;font-size:15px;line-height:1.6}
@@ -270,7 +271,7 @@ button,input,select,textarea{font:inherit}
 }
 .contact-grid b{
   display:block;font-size:10px;letter-spacing:.12em;text-transform:uppercase;
-  color:var(--clay);margin-bottom:4px;font-weight:500;
+  color:var(--mute);margin-bottom:4px;font-weight:500;
 }
 .contact-grid div{color:var(--ink-2)}
 form.book{
@@ -284,7 +285,8 @@ form.book input,form.book select,form.book textarea{
   border-radius:2px;background:var(--paper);color:var(--ink);outline:none;
   transition:border-color .2s var(--ease);
 }
-form.book input:focus,form.book select:focus,form.book textarea:focus{border-color:var(--clay)}
+form.book input:focus,form.book select:focus,form.book textarea:focus{border-color:var(--ink);outline:none}
+form.book input:focus-visible,form.book select:focus-visible,form.book textarea:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 form.book .row2{display:grid;grid-template-columns:1fr 1fr;gap:calc(var(--g)*1.5)}
 form.book .ok{
   display:none;margin:0;padding:12px;background:#e6efe2;color:#2a4026;
@@ -296,8 +298,9 @@ footer.site{
   display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
   border-top:1px solid var(--line);font-size:12px;color:var(--mute);
 }
-footer.site a{color:var(--clay-d);text-decoration:none;border-bottom:1px solid transparent}
-footer.site a:hover{border-bottom-color:var(--clay-d)}
+footer.site a{color:var(--ink);text-decoration:none;border-bottom:1px solid currentColor}
+footer.site a:hover{color:var(--ink-2)}
+footer.site a:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
 
 /* Mobile nav */
 .mnav{display:none;background:none;border:0;padding:8px;cursor:pointer;color:var(--ink)}
@@ -353,7 +356,7 @@ h1,h2,h3{text-wrap:balance}p,li,figcaption{text-wrap:pretty}
       <h1>Střih, barva a&nbsp;klidné tempo.</h1>
       <p class="lead">Malé studio pro lidi, kteří chtějí konzultaci, pořádnou práci a&nbsp;čas navíc&nbsp;— ne běžící pás.</p>
       <div class="hero-acts">
-        <a class="btn clay" href="#rezervace">Domluvit termín</a>
+        <a class="btn" href="#rezervace">Domluvit termín</a>
         <a class="btn ghost" href="#sluzby">Prohlédnout ceník</a>
       </div>
       <div class="hero-facts">
@@ -493,7 +496,7 @@ h1,h2,h3{text-wrap:balance}p,li,figcaption{text-wrap:pretty}
         <p class="eyebrow">Kde nás najdete</p>
         <p class="where-addr">Korunní 128<br>120 00 Praha 2</p>
         <p class="where-note">Vinohrady, pár kroků od náměstí Míru.</p>
-        <a class="where-link" href="https://mapy.cz/?q=Korunn%C3%AD%20128%2C%20Praha%202" target="_blank" rel="noopener">Otevřít v&nbsp;mapách →</a>
+        <a class="where-link" href="https://mapy.cz/?q=Korunn%C3%AD%20128%2C%20Praha%202" target="_blank" rel="noopener">Otevřít v&nbsp;mapách</a>
         <p class="fine">Adresa je ilustrační, salon je ukázka.</p>
       </div>
     </div>
@@ -523,7 +526,7 @@ h1,h2,h3{text-wrap:balance}p,li,figcaption{text-wrap:pretty}
           <div><label for="d">Preferovaný den</label><input id="d" name="date" type="date"></div>
         </div>
         <div><label for="m">Poznámka</label><textarea id="m" name="note" rows="2" placeholder="Např. dlouhé vlasy, radši odpoledne…"></textarea></div>
-        <button class="btn clay" type="submit">Odeslat poptávku (demo)</button>
+        <button class="btn" type="submit">Odeslat poptávku (demo)</button>
         <p class="ok" id="ok">Děkujeme&nbsp;— toto je jen ukázka. Žádná rezervace se neodeslala.</p>
         <p class="fine">Formulář nic neposílá. U&nbsp;ostrého webu napojíme kalendář (Reservio, SimplyBook…).</p>
       </form>

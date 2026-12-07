@@ -18,11 +18,10 @@
   --mute:#6b7178;
   --line:#d9d4c9;
   --line-2:#c4beb0;
-  --accent:#c45a1a;
+  --accent:#121416;
   --accent-ink:#fff;
   --panel:#fff;
   --ok:#1f6b4a;
-  --warn:#a35a12;
   --r:10px;
   --max:1120px;
   --pad:clamp(20px,4vw,40px);
@@ -39,7 +38,7 @@ button,input{font:inherit}
 
 /* demo ribbon */
 .ribbon{background:var(--ink);color:#fff;font-size:11px;letter-spacing:.14em;text-transform:uppercase;text-align:center;padding:10px 16px}
-.ribbon em{font-style:normal;color:#f0a36a}
+.ribbon em{font-style:normal;color:#e8e6e1}
 
 /* header */
 .top{position:sticky;top:0;z-index:40;background:rgba(244,242,237,.92);backdrop-filter:saturate(1.2) blur(10px);border-bottom:1px solid var(--line)}
@@ -50,7 +49,8 @@ button,input{font:inherit}
 .nav a:hover{color:var(--ink)}
 .nav .hrs{color:var(--mute);font-size:12px;letter-spacing:.04em}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:11px 18px;border-radius:999px;background:var(--accent);color:var(--accent-ink);font-weight:600;font-size:14px;border:0;cursor:pointer;transition:transform .15s ease, background .15s ease}
-.btn:hover{background:#a84b14;transform:translateY(-1px)}
+.btn:hover{background:#2a2e32;transform:translateY(-1px)}
+.btn:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
 .btn-ghost{background:transparent;color:var(--ink);border:1px solid var(--line-2)}
 .btn-ghost:hover{background:var(--bg-2);transform:none}
 .menu{display:none;background:none;border:0;padding:8px;cursor:pointer}
@@ -127,7 +127,9 @@ section{padding:64px 0}
 .chat-form input{flex:1;border:1px solid var(--line);border-radius:999px;padding:11px 16px;background:var(--bg);outline:none}
 .chat-form input:focus{border-color:var(--accent)}
 .chat-form button{width:44px;height:44px;border-radius:50%;border:0;background:var(--accent);color:#fff;cursor:pointer;display:grid;place-items:center;flex-shrink:0;transition:background .15s}
-.chat-form button:hover{background:#a84b14}
+.chat-form button:hover{background:#2a2e32}
+.chat-form button:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.chat-form input:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 .chat-form button svg{width:18px;height:18px}
 
 /* gallery strip — editorial, not marquee */
