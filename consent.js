@@ -256,16 +256,16 @@
     var style = document.createElement('style');
     style.id = 'nitiva-consent-style';
     style.textContent = [
-      '#nitiva-consent{position:fixed;z-index:2147483647;left:12px;right:12px;bottom:12px;margin:0 auto;max-width:720px;box-sizing:border-box;background:#0E1727;color:#F7F5F0;border-radius:16px;padding:18px 18px 16px;box-shadow:0 18px 50px rgba(14,23,39,.35);font:16px/1.45 Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}',
+      '#nitiva-consent{position:fixed;z-index:2147483647;left:12px;right:12px;bottom:12px;margin:0 auto;max-width:720px;box-sizing:border-box;background:#0E1727;color:#FFFFFF;border-radius:16px;padding:18px 18px 16px;box-shadow:0 18px 50px rgba(14,23,39,.35);font:16px/1.45 Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}',
       '#nitiva-consent[hidden]{display:none}',
       '#nitiva-consent p{margin:0 0 10px}',
-      '#nitiva-consent a{color:#D9FF6F}',
-      '#nitiva-consent .nitiva-consent-status{min-height:0;margin:0 0 12px;font-size:14px;color:#D9FF6F}',
+      '#nitiva-consent a{color:#FFFFFF}',
+      '#nitiva-consent .nitiva-consent-status{min-height:0;margin:0 0 12px;font-size:14px;color:#FFFFFF}',
       '#nitiva-consent .nitiva-consent-status:empty{display:none}',
       '#nitiva-consent .nitiva-consent-actions{display:flex;gap:10px}',
-      '#nitiva-consent .nitiva-consent-btn{flex:1 1 0;min-width:0;appearance:none;border:0;cursor:pointer;background:#F7F5F0;color:#0E1727;font:inherit;font-weight:800;font-size:16px;line-height:1.2;padding:12px 16px;border-radius:12px;text-align:center}',
-      '#nitiva-consent .nitiva-consent-btn:hover,#nitiva-consent .nitiva-consent-btn:focus-visible{background:#D9FF6F}',
-      '#nitiva-consent .nitiva-consent-btn:focus-visible{outline:3px solid #D9FF6F;outline-offset:2px}',
+      '#nitiva-consent .nitiva-consent-btn{flex:1 1 0;min-width:0;appearance:none;border:0;cursor:pointer;background:#FFFFFF;color:#0E1727;font:inherit;font-weight:800;font-size:16px;line-height:1.2;padding:12px 16px;border-radius:12px;text-align:center}',
+      '#nitiva-consent .nitiva-consent-btn:hover,#nitiva-consent .nitiva-consent-btn:focus-visible{background:#E2E5EA}',
+      '#nitiva-consent .nitiva-consent-btn:focus-visible{outline:3px solid #FFFFFF;outline-offset:2px}',
       'button.nitiva-cookie-settings{appearance:none;background:transparent;border:0;padding:0;margin:0;font:inherit;font-weight:800;color:inherit;text-decoration:underline;text-underline-offset:3px;cursor:pointer}',
       '.nitiva-cookie-settings-row{margin:12px 0 0}',
       '#nitiva-consent .nitiva-consent-short{display:none}',

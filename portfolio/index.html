@@ -8,7 +8,7 @@
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://nitiva.cz/og-en-2026-12.jpg">
 <link rel="icon" href="/favicon.svg">
 
-<script src="/consent.js"></script><link rel="stylesheet" href="/style.css?v=4">
+<script src="/consent.js"></script><link rel="stylesheet" href="/style.css?v=5">
 <style id="pf">
 .pf-hero{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:48px;align-items:center}
 .pf h1{font-size:clamp(34px,4.6vw,56px);line-height:1.06;letter-spacing:-.035em;font-weight:850;margin:8px 0 16px;color:#fff;max-width:18ch}
@@ -16,7 +16,7 @@
 .cz{display:block;font-size:15px;color:var(--muted);margin-top:6px;font-style:normal}
 .pf .cz{color:var(--soft)}
 .stats{display:flex;gap:28px;flex-wrap:wrap}
-.stat{display:flex;gap:10px;align-items:baseline}.stat .num{font-weight:800;color:var(--lime);font-variant-numeric:tabular-nums}.stat .num:after{content:"."}
+.stat{display:flex;gap:10px;align-items:baseline}.stat .num{font-weight:800;color:#fff;font-variant-numeric:tabular-nums}.stat .num:after{content:"."}
 .stat b{display:block;color:#fff;line-height:1.3}.stat span{display:block;color:var(--soft);font-size:14px}
 .pf .frame{justify-self:center}.pf .frame video{display:block;width:min(280px,100%);aspect-ratio:9/16;object-fit:cover;border-radius:16px;box-shadow:0 30px 60px -30px rgba(0,0,0,.8)}
 .sh{margin-bottom:12px}.sh h2{margin:0 0 10px}
@@ -40,6 +40,7 @@ ul.f{padding-left:20px;margin:16px 0 24px}ul.f li{margin-bottom:6px}
 .tag.demo{background:var(--ground);padding:3px 8px;border-radius:6px;color:var(--ink)}
 .demos video{display:block;width:100%;height:240px;object-fit:cover;border-radius:10px;background:var(--navy)}
 .prev{height:240px;border-radius:10px;display:grid;place-items:center}
+.prev.salon,.prev.ai{height:auto;aspect-ratio:3/2}
 .prev.salon{padding:0;overflow:hidden;background:#EFE7DF}.prev.salon img{width:100%;height:100%;object-fit:cover;display:block}
 .prev.ai{padding:0;overflow:hidden;background:#ebe7df}.prev.ai img{width:100%;height:100%;object-fit:cover;display:block}
 .demos h4{font-size:19px;letter-spacing:-.015em;margin:16px 0 6px}
@@ -49,8 +50,7 @@ ul.f{padding-left:20px;margin:16px 0 24px}ul.f li{margin-bottom:6px}
 .lk:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
 #demos .cta{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;background:var(--navy);color:#fff;border-radius:14px;padding:32px;margin-top:48px}
 #demos .cta h2{color:#fff;margin:0 0 6px}#demos .cta p{color:#C9D0DC;margin:0}
-#demos .cta .btn{background:var(--coral);color:var(--navy)}
-@media(max-width:900px){.pf-hero,.proj,.demos{grid-template-columns:1fr}.proj.rev .mock{order:0}.mock{padding-right:16px}}
+@media(max-width:900px){.prev.salon,.prev.ai{max-width:520px}.pf-hero,.proj,.demos{grid-template-columns:1fr}.proj.rev .mock{order:0}.mock{padding-right:16px}}
 </style>
 </head><body>
 <header class="site">
@@ -112,15 +112,15 @@ ul.f{padding-left:20px;margin:16px 0 24px}ul.f li{margin-bottom:6px}
  <div class="demos">
   <div class="card rv"><div class="top"><span class="tag demo">Demo · Video</span></div>
    <video src="/video/nitiva-ukazka-short-salon.mp4" controls playsinline muted preload="metadata"></video>
-   <h4>Vertical Short with animated captions</h4><p>20 s, 1080×1920, word-by-word captions and motion graphics – ready for Reels, TikTok and Shorts.<span class="cz">Vertikální video s titulky.</span></p><a class="lk" href="/video/nitiva-ukazka-short-salon.mp4">Open video</a></div>
+   <h4>Vertical Short with animated&nbsp;captions</h4><p>20 s, 1080×1920, word-by-word captions and motion graphics – ready for Reels, TikTok and Shorts.<span class="cz">Vertikální video s titulky.</span></p><a class="lk" href="/video/nitiva-ukazka-short-salon.mp4">Open video</a></div>
   <div class="card rv d1"><div class="top"><span class="tag demo">Demo · Website</span></div>
    <div class="prev salon"><img src="/portfolio/img/salon-lumen-card.webp" alt="Salon Lumen – ukázkový web" width="960" height="640" loading="lazy"></div>
-   <h4>One-page hair salon website</h4><p>Editorial landing page with services, price list, team, reviews and booking.<span class="cz">Jednostránkový web pro kadeřnictví – ceník, tým, recenze, rezervace.</span></p><a class="lk" href="/ukazky/salon-lumen/">Open demo</a></div>
+   <h4>One-page hair salon&nbsp;website</h4><p>Editorial landing page with services, price list, team, a gallery of work and a&nbsp;booking&nbsp;form.<span class="cz">Jednostránkový web pro kadeřnictví – ceník, tým, galerie, rezervační&nbsp;formulář.</span></p><a class="lk" href="/ukazky/salon-lumen/">Open demo</a></div>
   <div class="card rv d2"><div class="top"><span class="tag demo">Demo · AI</span></div>
    <div class="prev ai"><img src="/portfolio/img/ai-asistent-card.webp" alt="Autoservis Novák – AI asistent" width="960" height="640" loading="lazy"></div>
-   <h4>AI FAQ assistant for a car service</h4><p>Chat widget that answers opening hours, prices and booking questions 24/7.<span class="cz">AI asistent na časté dotazy.</span></p><a class="lk" href="/ukazky/ai-asistent/">Try the chat</a></div>
+   <h4>AI FAQ assistant for a car&nbsp;service</h4><p>Chat widget that answers opening hours, prices and booking questions&nbsp;24/7.<span class="cz">AI asistent na časté dotazy.</span></p><a class="lk" href="/ukazky/ai-asistent/">Try the chat</a></div>
  </div>
- <div class="cta rv"><div><h2>Want something like this?</h2><p>Tell me what you need and I'll send a free draft before you commit.<br>Napište mi, pošlu vám nezávazný návrh zdarma.</p></div><a class="btn" href="mailto:milos@nitiva.cz">milos@nitiva.cz</a></div>
+ <div class="cta rv"><div><h2>Want something like this?</h2><p>Tell me what you need and I'll send a free draft before you commit.<br>Napište mi, pošlu vám nezávazný návrh&nbsp;zdarma.</p></div><a class="btn" href="mailto:milos@nitiva.cz">milos@nitiva.cz</a></div>
 </div></section>
 
 </main>

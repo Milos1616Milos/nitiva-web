@@ -128,7 +128,7 @@
     var style = doc.createElement('style');
     if (style.setAttribute) style.setAttribute('id', 'nitiva-wa-style');
     else style.id = 'nitiva-wa-style';
-    style.textContent = '.wa-float{display:none}@media(max-width:820px){.wa-float{display:inline-flex;align-items:center;position:fixed;z-index:45;left:16px;bottom:16px;background:#D9FF6F;color:#0E1727;font-weight:800;font-size:15px;line-height:1.2;text-decoration:none;padding:14px 16px;border-radius:999px;box-shadow:0 10px 24px -12px rgba(14,23,39,.65);min-height:48px}body:has(.wa-float){padding-bottom:80px}}[data-whatsapp-slot]:empty{display:none}[data-whatsapp-slot] .btn{width:100%}';
+    style.textContent = '.wa-float{display:none}@media(max-width:820px){.wa-float{display:inline-flex;align-items:center;position:fixed;z-index:45;left:16px;bottom:16px;background:#FFFFFF;color:#0E1727;border:1.5px solid #0E1727;font-weight:800;font-size:15px;line-height:1.2;text-decoration:none;padding:14px 16px;border-radius:999px;box-shadow:0 10px 24px -12px rgba(14,23,39,.65);min-height:48px}.wa-float:focus-visible{outline:3px solid #FFFFFF;outline-offset:0;box-shadow:0 0 0 6px #0E1727}body:has(.wa-float){padding-bottom:80px}}[data-whatsapp-slot]:empty{display:none}[data-whatsapp-slot] .btn{width:100%}';
     doc.head.appendChild(style);
   }
 
