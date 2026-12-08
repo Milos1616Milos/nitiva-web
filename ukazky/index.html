@@ -33,23 +33,21 @@
 .proj h3{font-size:26px;letter-spacing:-.02em;margin:6px 0 10px}
 .tag{font-size:13.5px;font-weight:600;color:var(--muted)}
 ul.f{padding-left:20px;margin:16px 0 24px}ul.f li{margin-bottom:6px}
-.demos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
-.demos .card{display:flex;flex-direction:column}
-.demos .top{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}
-.demos .num{font-weight:800;color:var(--deep)}.demos .num:after{content:"."}
-.tag.demo{background:var(--ground);padding:3px 8px;border-radius:6px;color:var(--ink)}
-
-.prev{height:240px;border-radius:10px;display:grid;place-items:center}
-.prev.salon{padding:0;overflow:hidden;background:#ebe7df}.prev.salon img{width:100%;height:100%;object-fit:cover;display:block}
-.prev.ai{padding:0;overflow:hidden;background:#ebe7df}.prev.ai img{width:100%;height:100%;object-fit:cover;display:block}
-.demos h4{font-size:19px;letter-spacing:-.015em;margin:16px 0 6px}
-.demos p{margin:0 0 12px}
-.lk{margin-top:auto;color:var(--ink);font-weight:700;text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
-.lk:hover{color:var(--ink)}
-.lk:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
-#demos .cta{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;background:var(--navy);color:#fff;border-radius:14px;padding:32px;margin-top:48px}
-#demos .cta h2{color:#fff;margin:0 0 6px}#demos .cta p{color:#C9D0DC;margin:0}
+.demos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 40px}
+.demo-item{display:flex;flex-direction:column;border-top:1px solid var(--line);padding-top:20px}
+.demo-meta{font-size:13px;font-weight:600;color:var(--muted);letter-spacing:.01em;margin:0 0 14px}
+.demo-shot{margin:0 0 18px;border:1px solid var(--line);background:var(--ground);aspect-ratio:16/10;overflow:hidden}
+.demo-shot img{width:100%;height:100%;object-fit:cover;display:block}
+.demo-item h3{font-size:21px;line-height:1.25;letter-spacing:-.02em;color:var(--ink);margin:0 0 8px}
+.demo-item .demo-desc{margin:0 0 18px;color:var(--muted);font-size:15.5px;line-height:1.6;max-width:48ch}
+.lk{margin-top:auto;display:inline-flex;align-items:center;align-self:flex-start;min-height:44px;color:var(--navy);font-weight:700;font-size:15.5px;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1.5px}
+.lk:hover{color:var(--deep);text-decoration-thickness:2px}
+.lk:focus-visible{outline:2px solid var(--navy);outline-offset:3px}
+#demos .cta{display:flex;justify-content:space-between;align-items:center;gap:20px 28px;flex-wrap:wrap;background:var(--navy);color:#fff;border-radius:2px;padding:28px 32px;margin-top:52px}
+#demos .cta h2{color:#fff;font-size:clamp(22px,2.4vw,28px);margin:0 0 6px}#demos .cta p{color:#C9D0DC;margin:0;max-width:52ch}
+#demos .cta .btn{border-radius:4px}
 @media(max-width:900px){.pf-hero,.proj,.demos{grid-template-columns:1fr}.proj.rev .mock{order:0}.mock{padding-right:16px}}
+@media(max-width:520px){#demos .cta{padding:24px 20px}#demos .cta .btn{width:100%}}
 h1,h2,h3{text-wrap:balance}p,li,figcaption{text-wrap:pretty}
 </style>
 </head><body>
@@ -104,14 +102,22 @@ h1,h2,h3{text-wrap:balance}p,li,figcaption{text-wrap:pretty}
 </div></section>
 
 <section id="demos" style="padding-top:20px"><div class="wrap">
- <div class="sh rv"><h2>Ukázky</h2><p class="lead">Firmy v&nbsp;těchto ukázkách neexistují. Jde o&nbsp;to, abyste viděli styl a&nbsp;co může web nebo asistent umět.</p></div>
+ <div class="sh rv"><h2>Ukázky</h2><p class="lead">Firmy v&nbsp;těchto ukázkách neexistují. Stránky slouží jen k&nbsp;tomu, abyste viděli rozvržení a&nbsp;jak může fungovat jednoduchý web nebo chat.</p></div>
  <div class="demos">
-  <div class="card rv d1"><div class="top"><span class="tag demo">Ukázka · Web</span></div>
-   <div class="prev salon"><img src="/portfolio/img/salon-lumen-card.webp" alt="Salon Lumen – ukázkový web" width="960" height="640" loading="lazy"></div>
-   <h4>Web kadeřnictví na&nbsp;jedné&nbsp;stránce</h4><p>Služby, ceník, tým, průběh návštěvy a&nbsp;rezervace.</p><a class="lk" href="/ukazky/salon-lumen/">Otevřít ukázku</a></div>
-  <div class="card rv d2"><div class="top"><span class="tag demo">Ukázka · AI</span></div>
-   <div class="prev ai"><img src="/portfolio/img/ai-asistent-card.webp" alt="Autoservis Novák – AI asistent" width="960" height="640" loading="lazy"></div>
-   <h4>AI asistent pro&nbsp;autoservis</h4><p>Okno chatu na webu, které odpoví na otevírací dobu, orientační ceny a&nbsp;objednání termínu, i&nbsp;když v&nbsp;dílně nikdo nezvedá telefon.</p><a class="lk" href="/ukazky/ai-asistent/">Vyzkoušet chat</a></div>
+  <article class="demo-item">
+   <p class="demo-meta">Ukázka · Web · Smyšlená firma</p>
+   <figure class="demo-shot"><img src="/ukazky/salon-lumen/img/hero.jpg" alt="Salon Lumen – ilustrační fotografie interiéru ukázkového kadeřnictví" width="1600" height="1200" loading="lazy"></figure>
+   <h3>Salon Lumen — web kadeřnictví</h3>
+   <p class="demo-desc">Jednostránkový web smyšleného pražského kadeřnictví: služby s&nbsp;orientačním ceníkem, kadeřníci, průběh návštěvy a&nbsp;ukázkový rezervační formulář.</p>
+   <a class="lk" href="/ukazky/salon-lumen/">Otevřít ukázku</a>
+  </article>
+  <article class="demo-item">
+   <p class="demo-meta">Ukázka · AI asistent · Smyšlená firma</p>
+   <figure class="demo-shot"><img src="/ukazky/ai-asistent/img/bay.jpg" alt="Autoservis Novák – ilustrační fotografie dílny ukázkového autoservisu" width="1200" height="800" loading="lazy"></figure>
+   <h3>Autoservis Novák — AI asistent na&nbsp;webu</h3>
+   <p class="demo-desc">Web smyšlené brněnské dílny s&nbsp;funkčním oknem chatu. Odpovídá na&nbsp;otevírací dobu, základní ceny a&nbsp;objednání, i&nbsp;když v&nbsp;dílně nikdo nezvedá telefon.</p>
+   <a class="lk" href="/ukazky/ai-asistent/">Vyzkoušet chat</a>
+  </article>
  </div>
  <div class="cta rv"><div><h2>Chcete něco&nbsp;podobného?</h2><p>Napište, co potřebujete. Než se k&nbsp;čemukoli zavážete, pošlu vám návrh zdarma.</p></div><a class="btn" href="mailto:milos@nitiva.cz">milos@nitiva.cz</a></div>
 </div></section>

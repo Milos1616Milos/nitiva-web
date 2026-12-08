@@ -1,14 +1,10 @@
 <!doctype html>
 <!--
-  Fotografie (Unsplash License, komerční použití povoleno: https://unsplash.com/license)
+  Ilustrační fotografie (Unsplash License, komerční použití povoleno: https://unsplash.com/license)
   - hero.jpg   https://unsplash.com/photos/grayscale-photo-of-woman-using-laptop-near-three-salon-chairs-VjRpkGtS55w  (Adam Winger)
-  - chair.jpg  https://unsplash.com/photos/barber-chairs-in-sunlit-barbershop-QmH_pfIuojQ  (Waves Barbershop)
-  - color.jpg  https://unsplash.com/photos/a-woman-with-an-afro-is-looking-at-the-camera-_cvwXhGqG-o  (Jessica Felicio)
   - detail.jpg https://unsplash.com/photos/woman-holding-hair-dryer-WXmHwPcFamo  (Adam Winger)
-  - makeup.jpg https://unsplash.com/photos/woman-getting-lips-applied-with-lipstick-YGmk9UZMdZg  (freestocks)
   - cut.jpg    https://unsplash.com/photos/woman-in-white-long-sleeved-shirt-standing-in-front-of-pink-wall-WCPg9ROZbM0  (Element5 Digital)
-  - team1.jpg  https://unsplash.com/photos/purple-haired-woman-in-black-top-leaning-on-wall-tLKOj6cNwe0  (Kareya Saleh)
-  - team2.jpg  https://unsplash.com/photos/hairstylist-blow-drying-client-hair-FkAZqQJTbXM  (Adam Winger)
+  - chair.jpg  https://unsplash.com/photos/barber-chairs-in-sunlit-barbershop-QmH_pfIuojQ  (Waves Barbershop)
   - barber.jpg https://unsplash.com/photos/man-sitting-on-barbers-chair-IvQeAVeJULw  (Allef Vinicius)
 -->
 <html lang="cs">
@@ -17,529 +13,851 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
-<title>Salon Lumen – ukázkový web (DEMO) · Nitiva</title>
-<meta name="description" content="Ukázkový web smyšleného vlasového studia. Vytvořila Nitiva jako demo – nejde o skutečný salon.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;0,6..96,600;1,6..96,400;1,6..96,500&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+<title>Salon Lumen — ukázkový web (DEMO, smyšlená firma) · Nitiva</title>
+<meta name="description" content="Ukázkový web smyšleného kadeřnictví Salon Lumen. Připravila Nitiva jako demo — nejde o skutečný salon.">
+<link rel="icon" href="/favicon.svg">
 <style>
-/* 8px spacing grid · type scale 12/14/16/18/22/28/40/56 */
+@font-face{font-family:'Newsreader';font-style:normal;font-weight:400 500;font-display:swap;src:url(/fonts/Newsreader-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Newsreader';font-style:normal;font-weight:400 500;font-display:swap;src:url(/fonts/Newsreader-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'IBM Plex Sans';font-style:normal;font-weight:400 600;font-display:swap;src:url(/fonts/IBMPlexSans-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'IBM Plex Sans';font-style:normal;font-weight:400 600;font-display:swap;src:url(/fonts/IBMPlexSans-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+
 :root{
-  --ink:#1c1814;
-  --ink-2:#2e2924;
-  --paper:#f4efe6;
-  --paper-2:#ebe4d8;
-  --sand:#e2d8c8;
-  --mute:#6e665c;
-  --line:rgba(28,24,20,.10);
-  --line-2:rgba(28,24,20,.18);
-  --white:#fffdf9;
+  --paper:#FAF8F4;
+  --alt:#F1EDE5;
+  --surface:#FFFFFF;
+  --ink:#1F1D1A;
+  --muted:#5E5850;
+  --line:#DCD6CB;
+  --line-strong:#B8B0A2;
+  --accent:#2E4337;
+  --accent-hover:#223329;
+  --serif:'Newsreader',Georgia,'Times New Roman',serif;
+  --sans:'IBM Plex Sans',system-ui,-apple-system,'Segoe UI',sans-serif;
   --max:1080px;
-  --g:8px;
-  --ease:cubic-bezier(.22,1,.36,1);
 }
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
+
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 body{
-  margin:0;background:var(--paper);color:var(--ink);
-  font-family:Outfit,system-ui,sans-serif;font-weight:400;
-  font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased;
+  margin:0;
+  background:var(--paper);
+  color:var(--ink);
+  font:400 16px/1.6 var(--sans);
+  -webkit-font-smoothing:antialiased;
   text-rendering:optimizeLegibility;
 }
 img{display:block;max-width:100%;height:auto}
-a{color:inherit}
+a{color:inherit;text-underline-offset:3px;text-decoration-thickness:1px}
 button,input,select,textarea{font:inherit}
-::selection{background:rgba(28,24,20,.18)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+h1,h2,h3{font-family:var(--serif);font-weight:400;margin:0;color:var(--ink);text-wrap:balance}
+p,li,figcaption{text-wrap:pretty}
 
-.serif{font-family:"Bodoni Moda",Georgia,serif}
-.wrap{max-width:var(--max);margin:0 auto;padding:0 calc(var(--g)*3)}
+.wrap{width:min(var(--max),100% - 36px);margin-inline:auto}
 
-/* DEMO */
+/* Demo banner */
 .demo-bar{
-  position:sticky;top:0;z-index:60;
-  background:var(--ink);color:#e8e0d4;
-  font-size:11px;letter-spacing:.14em;text-transform:uppercase;
-  text-align:center;padding:calc(var(--g)*1.25) calc(var(--g)*2);font-weight:500;
+  background:var(--ink);
+  color:#EAE5DC;
+  font-size:13px;
+  line-height:1.45;
+  padding:9px 16px;
+  text-align:center;
 }
-.demo-bar .nw{white-space:nowrap}
-.demo-bar a{color:var(--paper);text-decoration:none;border-bottom:1px solid transparent}
-.demo-bar a:hover,.demo-bar a:focus-visible{border-bottom-color:var(--paper)}
+.demo-bar strong{color:#FFFFFF;font-weight:600}
+.demo-bar a{color:#FFFFFF;text-decoration:underline}
+.demo-bar a:hover{color:#DCD6CB}
 
-/* NAV */
-.nav{
-  display:flex;align-items:center;justify-content:space-between;
-  padding:calc(var(--g)*3) 0 calc(var(--g)*2.5);
+/* Header */
+.site-head{border-bottom:1px solid var(--line);background:var(--paper)}
+.head-row{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:20px;
+  min-height:70px;
+  position:relative;
 }
-.logo{
-  font-family:"Bodoni Moda",serif;font-size:26px;font-weight:600;
-  letter-spacing:-.02em;text-decoration:none;line-height:1;
+.brand{
+  font-family:var(--serif);
+  font-size:24px;
+  font-weight:500;
+  letter-spacing:-.01em;
+  text-decoration:none;
+  white-space:nowrap;
 }
-.logo em{font-style:italic;font-weight:400;color:var(--mute);padding-left:2px}
-.nav-links{display:flex;align-items:center;gap:calc(var(--g)*3)}
-.nav-links a{
-  text-decoration:none;font-size:13px;font-weight:500;color:var(--mute);
-  letter-spacing:.02em;transition:color .2s var(--ease);
+.nav-desktop{
+  display:flex;
+  align-items:center;
+  gap:24px;
+  font-size:15px;
 }
-.nav-links a:hover{color:var(--ink)}
-.nav-hours{font-size:12px;color:var(--mute);letter-spacing:.04em}
+.nav-desktop a{color:var(--muted);text-decoration:none}
+.nav-desktop a:hover{color:var(--ink);text-decoration:underline}
+.nav-desktop a.nav-book{
+  color:var(--ink);
+  font-weight:600;
+  text-decoration:underline;
+}
+.nav-mobile{display:none}
+.nav-mobile summary{
+  list-style:none;
+  cursor:pointer;
+  padding:8px 14px;
+  min-height:44px;
+  display:inline-flex;
+  align-items:center;
+  border:1px solid var(--line-strong);
+  border-radius:3px;
+  font-size:14px;
+  font-weight:500;
+  color:var(--ink);
+  background:var(--paper);
+}
+.nav-mobile summary::-webkit-details-marker{display:none}
+.nav-mobile nav{
+  position:absolute;
+  left:0;
+  right:0;
+  top:100%;
+  z-index:20;
+  background:var(--paper);
+  border-bottom:1px solid var(--line);
+  padding:8px 0 16px;
+  display:grid;
+}
+.nav-mobile nav a{
+  padding:11px 4px;
+  border-top:1px solid var(--line);
+  text-decoration:none;
+  font-size:16px;
+  color:var(--ink);
+}
+.nav-mobile nav a:first-child{border-top:0}
+.nav-mobile nav a.nav-book{font-weight:600;text-decoration:underline}
+
+/* Buttons & links */
 .btn{
-  display:inline-flex;align-items:center;justify-content:center;gap:8px;
-  background:var(--ink);color:var(--paper);text-decoration:none;
-  font-size:13px;font-weight:500;letter-spacing:.04em;
-  padding:12px 20px;border:1px solid var(--ink);border-radius:999px;cursor:pointer;
-  transition:background .25s var(--ease),color .25s var(--ease),border-color .25s var(--ease),transform .2s var(--ease);
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  min-height:46px;
+  padding:11px 22px;
+  background:var(--accent);
+  color:#FFFFFF;
+  border:1px solid var(--accent);
+  border-radius:3px;
+  font-size:15px;
+  font-weight:600;
+  text-decoration:none;
+  cursor:pointer;
 }
-.btn:hover{background:var(--ink-2);border-color:var(--ink-2);transform:translateY(-1px)}
-.btn:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
-.btn:active{transform:none}
-.btn.ghost{background:transparent;color:var(--ink);border-color:var(--line-2)}
-.btn.ghost:hover{border-color:var(--ink);background:transparent;transform:translateY(-1px)}
-.btn.sm{padding:10px 16px;font-size:12px}
-.nav-links a.btn{color:var(--paper)}
-.nav-links a.btn:hover{color:var(--paper);background:var(--ink-2);border-color:var(--ink-2)}
-.nav-links a.btn:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.btn:hover{background:var(--accent-hover);border-color:var(--accent-hover)}
+.text-link{
+  display:inline-flex;
+  align-items:center;
+  min-height:46px;
+  color:var(--ink);
+  font-size:15px;
+  font-weight:500;
+  text-decoration:underline;
+  text-underline-offset:4px;
+}
+.text-link:hover{color:var(--accent)}
 
-/* HERO */
-.hero{
-  display:grid;grid-template-columns:1.12fr .88fr;gap:calc(var(--g)*4);
-  align-items:stretch;padding-bottom:calc(var(--g)*7);
+/* Hero */
+.hero{padding:44px 0 56px}
+.hero-grid{
+  display:grid;
+  grid-template-columns:minmax(0,5fr) minmax(0,7fr);
+  gap:36px 48px;
+  align-items:start;
 }
-.hero-photo{
-  position:relative;border-radius:2px;overflow:hidden;
-  background:var(--sand);aspect-ratio:4/5;min-height:0;
+.hero-place{
+  margin:0 0 12px;
+  font-size:14px;
+  color:var(--muted);
 }
-.hero-photo img{width:100%;height:100%;object-fit:cover}
-.hero-photo .cap{
-  position:absolute;left:var(--g);bottom:var(--g);
-  background:rgba(244,239,230,.94);backdrop-filter:blur(8px);
-  padding:8px 12px;font-size:11px;color:var(--mute);letter-spacing:.08em;text-transform:uppercase;
-}
-.hero-copy{display:flex;flex-direction:column;justify-content:flex-end;padding:calc(var(--g)*2) 0 calc(var(--g)*1)}
-.eyebrow{
-  display:inline-flex;align-items:center;gap:10px;
-  font-size:11px;font-weight:500;letter-spacing:.18em;text-transform:uppercase;
-  color:var(--mute);margin:0 0 calc(var(--g)*2.5);
-}
-.eyebrow:before{content:"";width:24px;height:1px;background:var(--mute)}
 .hero h1{
-  font-family:"Bodoni Moda",serif;font-weight:500;font-style:italic;
-  font-size:clamp(40px,5.2vw,56px);line-height:1.12;letter-spacing:-.03em;
-  margin:0 0 calc(var(--g)*2.5);max-width:11ch;
+  font-size:clamp(34px,4.5vw,52px);
+  line-height:1.12;
+  letter-spacing:-.015em;
+  margin-bottom:18px;
+  max-width:14ch;
 }
 .hero .lead{
-  font-size:17px;line-height:1.55;color:var(--mute);font-weight:300;
-  max-width:34ch;margin:0 0 calc(var(--g)*3.5);
+  margin:0 0 26px;
+  font-size:17px;
+  line-height:1.6;
+  color:var(--muted);
+  max-width:42ch;
 }
-.hero-acts{display:flex;flex-wrap:wrap;gap:calc(var(--g)*1.5);margin-bottom:calc(var(--g)*5)}
-.hero-facts{
-  display:grid;grid-template-columns:1fr 1fr;gap:calc(var(--g)*2.5) calc(var(--g)*2);
-  border-top:1px solid var(--line);padding-top:calc(var(--g)*3);margin-top:auto;
+.hero-actions{
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  gap:12px 24px;
+  margin-bottom:28px;
 }
-.hero-facts b{
-  display:block;font-family:"Bodoni Moda",serif;font-size:22px;font-weight:500;
-  letter-spacing:-.02em;margin-bottom:2px;line-height:1.1;
+.hero-meta{
+  border-top:1px solid var(--line);
+  padding-top:16px;
+  margin:0;
+  font-size:14.5px;
+  line-height:1.6;
+  color:var(--muted);
 }
-.hero-facts span{font-size:12px;color:var(--mute);letter-spacing:.02em}
+.hero-meta strong{color:var(--ink);font-weight:600}
+.hero-fig{margin:0}
+.hero-fig img{
+  width:100%;
+  aspect-ratio:4/3;
+  object-fit:cover;
+  border:1px solid var(--line);
+}
+.hero-fig figcaption{
+  margin-top:8px;
+  font-size:13.5px;
+  color:var(--muted);
+}
 
-/* BAND */
-.band{background:var(--ink);color:var(--paper);padding:calc(var(--g)*8) 0}
-.band-inner{display:grid;grid-template-columns:1.25fr .75fr;gap:calc(var(--g)*6);align-items:end}
-.band h2{
-  font-family:"Bodoni Moda",serif;font-weight:400;font-style:italic;
-  font-size:clamp(26px,3.2vw,36px);line-height:1.25;margin:0 0 calc(var(--g)*2);letter-spacing:-.02em;
-  max-width:18ch;
-}
-.band p{margin:0;color:#c4b9ab;font-weight:300;font-size:15px;max-width:44ch;line-height:1.6}
-.hours{
-  background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.1);
-  padding:calc(var(--g)*3);border-radius:2px;
-}
-.hours h3{
-  margin:0 0 calc(var(--g)*2);font-size:11px;letter-spacing:.16em;text-transform:uppercase;
-  color:var(--paper);font-weight:500;
-}
-.hours dl{margin:0;display:grid;grid-template-columns:1fr auto;gap:10px 20px;font-size:14px}
-.hours dt{color:#c4b9ab;font-weight:300}.hours dd{margin:0;text-align:right;font-weight:500}
-
-/* SECTION */
-.section{padding:calc(var(--g)*9) 0}
-.section-head{
-  display:flex;justify-content:space-between;align-items:end;gap:calc(var(--g)*4);
-  margin-bottom:calc(var(--g)*4);flex-wrap:wrap;
-}
-.section-head h2{
-  font-family:"Bodoni Moda",serif;font-weight:500;font-size:clamp(28px,3.4vw,40px);
-  letter-spacing:-.025em;margin:0;line-height:1.15;max-width:14ch;
-}
-.section-head h2 em{font-style:italic;font-weight:400}
-.section-head p{margin:0;color:var(--mute);max-width:34ch;font-weight:300;font-size:14px;line-height:1.55}
-
-/* Divider ornament */
-.orn{
-  display:flex;align-items:center;justify-content:center;gap:14px;
-  color:var(--mute);margin:0 0 calc(var(--g)*4);
-}
-.orn svg{display:block}
-.orn:before,.orn:after{content:"";height:1px;width:48px;background:var(--line-2)}
-
-/* GALLERY */
-.gallery{
+/* Sections */
+.band{padding:56px 0;border-top:1px solid var(--line)}
+.band-alt{background:var(--alt)}
+.split{
   display:grid;
-  grid-template-columns:1.35fr 1fr 1fr;
-  grid-template-rows:minmax(200px,1fr) minmax(200px,1fr);
-  gap:calc(var(--g)*1.5);
-  min-height:480px;
+  grid-template-columns:minmax(0,4.2fr) minmax(0,7.8fr);
+  gap:24px 52px;
+  align-items:start;
 }
-.gallery figure{
-  margin:0;overflow:hidden;border-radius:2px;background:var(--sand);position:relative;
+.sec-title{
+  font-size:clamp(26px,3.2vw,36px);
+  line-height:1.18;
+  margin-bottom:12px;
 }
-.gallery img{
-  width:100%;height:100%;object-fit:cover;
-  transition:transform .7s var(--ease);
+.sec-note{
+  margin:0;
+  font-size:15px;
+  line-height:1.6;
+  color:var(--muted);
+  max-width:36ch;
 }
-.gallery figure:hover img{transform:scale(1.03)}
-.gallery .tall{grid-row:1 / span 2}
-.gallery figcaption{
-  position:absolute;left:0;right:0;bottom:0;padding:10px 14px;
-  background:rgba(28,24,20,.55);
-  color:#fff;font-size:11px;letter-spacing:.1em;text-transform:uppercase;
-  opacity:.92;
+.sec-note + .sec-note{margin-top:12px}
+
+/* Price list */
+.price-list{
+  margin:0;
+  padding:0;
+  list-style:none;
+  border-top:1px solid var(--ink);
+}
+.price-row{
+  display:grid;
+  grid-template-columns:minmax(0,1fr) auto;
+  gap:8px 24px;
+  padding:16px 0;
+  border-bottom:1px solid var(--line);
+  align-items:baseline;
+}
+.price-row h3{
+  font-family:var(--sans);
+  font-size:16px;
+  font-weight:600;
+  line-height:1.35;
+  margin:0;
+}
+.price-row p{
+  margin:4px 0 0;
+  font-size:14.5px;
+  color:var(--muted);
+  line-height:1.5;
+  max-width:46ch;
+}
+.price-val{
+  font-family:var(--sans);
+  font-size:16px;
+  font-weight:600;
+  color:var(--ink);
+  white-space:nowrap;
+  font-variant-numeric:tabular-nums;
+}
+.price-footnote{
+  margin:14px 0 0;
+  font-size:14px;
+  color:var(--muted);
+  line-height:1.55;
 }
 
-/* SERVICES */
-.services{display:grid;grid-template-columns:.85fr 1.15fr;gap:calc(var(--g)*6);align-items:start}
-.services-side h2{max-width:12ch}
-.note{
-  margin-top:calc(var(--g)*3);padding:calc(var(--g)*2.5);
-  background:var(--paper-2);border-radius:2px;border-left:2px solid var(--ink);
-  font-size:13px;color:var(--mute);font-weight:300;line-height:1.55;
+/* Photos */
+.photo-head{
+  display:flex;
+  justify-content:space-between;
+  align-items:baseline;
+  gap:12px 32px;
+  flex-wrap:wrap;
+  margin-bottom:24px;
 }
-.menu{border-top:1px solid var(--ink)}
-.menu-row{
-  display:grid;grid-template-columns:1fr auto;gap:calc(var(--g)*2);
-  padding:calc(var(--g)*2.5) 0;border-bottom:1px solid var(--line);
-  align-items:baseline;transition:background .2s var(--ease);
+.photo-head p{margin:0;font-size:14.5px;color:var(--muted)}
+.photo-strip{
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:20px;
+  align-items:start;
 }
-.menu-row:hover{background:rgba(28,24,20,.04);margin:0 -12px;padding-left:12px;padding-right:12px}
-.menu-row h3{margin:0;font-size:16px;font-weight:500;letter-spacing:-.01em}
-.menu-row p{margin:6px 0 0;font-size:13px;color:var(--mute);font-weight:300;max-width:42ch;line-height:1.5}
-.menu-row .price{
-  font-family:"Bodoni Moda",serif;font-size:20px;font-weight:500;white-space:nowrap;line-height:1;
+.photo-strip figure{margin:0}
+.photo-strip img{
+  width:100%;
+  aspect-ratio:4/3;
+  object-fit:cover;
+  border:1px solid var(--line);
 }
-.menu-row .price small{
-  display:block;font-family:Outfit,sans-serif;font-size:10px;color:var(--mute);
-  font-weight:500;text-align:right;margin-top:4px;letter-spacing:.08em;text-transform:uppercase;
+.photo-strip .portrait img{aspect-ratio:4/3;object-position:center 35%}
+.photo-strip figcaption{
+  margin-top:8px;
+  font-size:13.5px;
+  color:var(--muted);
 }
 
-/* TEAM */
-.team{display:grid;grid-template-columns:repeat(3,1fr);gap:calc(var(--g)*2.5)}
-.member{
-  background:var(--white);border-radius:2px;overflow:hidden;border:1px solid var(--line);
-  transition:transform .3s var(--ease),box-shadow .3s var(--ease);
+/* Team directory (no 3-card template grid) */
+.team-photo{margin:24px 0 0}
+.team-photo img{
+  width:100%;
+  aspect-ratio:3/2;
+  object-fit:cover;
+  border:1px solid var(--line);
 }
-.member:hover{transform:translateY(-3px);box-shadow:0 16px 40px -24px rgba(28,24,20,.35)}
-.member .ph{overflow:hidden;aspect-ratio:4/5;background:var(--sand)}
-.member img{width:100%;height:100%;object-fit:cover;transition:transform .7s var(--ease)}
-.member:hover img{transform:scale(1.04)}
-.member .bio{padding:calc(var(--g)*2.5)}
-.member h3{margin:0 0 4px;font-family:"Bodoni Moda",serif;font-size:24px;font-weight:500;letter-spacing:-.02em}
-.member .role{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);margin-bottom:calc(var(--g)*1.5);font-weight:500}
-.member p{margin:0;font-size:13px;color:var(--mute);font-weight:300;line-height:1.55}
+.team-photo figcaption{
+  margin-top:8px;
+  font-size:13.5px;
+  color:var(--muted);
+}
+.roster{
+  margin:0;
+  padding:0;
+  list-style:none;
+  border-top:1px solid var(--line);
+}
+.roster li{
+  display:grid;
+  grid-template-columns:minmax(0,190px) minmax(0,1fr);
+  gap:6px 28px;
+  padding:20px 0;
+  border-bottom:1px solid var(--line);
+  align-items:baseline;
+}
+.roster h3{
+  font-size:22px;
+  line-height:1.25;
+  margin:0 0 2px;
+}
+.roster .role{
+  display:block;
+  font-size:14px;
+  color:var(--muted);
+}
+.roster p{
+  margin:0;
+  font-size:15.5px;
+  line-height:1.6;
+  color:var(--ink);
+  max-width:48ch;
+}
 
-/* NÁVŠTĚVA */
-.visit-flow{background:var(--paper-2);padding:calc(var(--g)*9) 0}
-.visit-flow .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:calc(var(--g)*6);align-items:start}
-.prose{max-width:60ch}
-.prose p{margin:0 0 1.15em;font-size:17px;line-height:1.72;font-weight:300;color:var(--ink)}
-.prose p:last-child{margin-bottom:0}
-.prose strong{font-family:"Bodoni Moda",serif;font-weight:500;font-size:1.12em;color:var(--ink);margin-right:.25em}
+/* Visit steps */
+.steps{
+  margin:0;
+  padding:0;
+  list-style:none;
+  counter-reset:step;
+  display:grid;
+  gap:20px;
+}
+.steps li{
+  counter-increment:step;
+  display:grid;
+  grid-template-columns:28px minmax(0,1fr);
+  gap:14px;
+  align-items:baseline;
+}
+.steps li::before{
+  content:counter(step) ".";
+  font-family:var(--serif);
+  font-size:19px;
+  color:var(--muted);
+  font-variant-numeric:tabular-nums;
+}
+.steps h3{
+  font-family:var(--sans);
+  font-size:16px;
+  font-weight:600;
+  margin:0 0 4px;
+}
+.steps p{
+  margin:0;
+  font-size:15.5px;
+  line-height:1.6;
+  color:var(--muted);
+  max-width:56ch;
+}
 
-/* VISIT */
-.visit{display:grid;grid-template-columns:1fr 1fr;gap:calc(var(--g)*5);align-items:start}
-.visit>div:first-child{position:sticky;top:96px}
-.where{background:var(--paper-2);border:1px solid var(--line);border-radius:2px;padding:calc(var(--g)*5) calc(var(--g)*4)}
-.where-addr{font-family:"Bodoni Moda",serif;font-size:clamp(30px,3.4vw,42px);font-weight:500;line-height:1.14;letter-spacing:-.02em;margin:0 0 18px;color:var(--ink)}
-.where-note{margin:0 0 24px;max-width:36ch;font-size:15px;line-height:1.6;font-weight:300;color:var(--mute)}
-.where-link{display:inline-block;font-size:14px;font-weight:500;color:var(--ink);text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:2px}
-.where-link:hover{color:var(--ink-2)}
-.where-link:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
-.where .fine{margin-top:28px;padding-top:14px;border-top:1px solid var(--line)}
-.fine{margin:10px 0 0;font-size:12px;color:var(--mute);font-weight:300}
-.contact-block .addr{margin:0 0 calc(var(--g)*3);color:var(--mute);font-weight:300;font-size:15px;line-height:1.6}
+/* Contact & booking */
 .contact-grid{
-  display:grid;grid-template-columns:1fr 1fr;gap:calc(var(--g)*2);
-  margin-bottom:calc(var(--g)*3.5);font-size:14px;
+  display:grid;
+  grid-template-columns:minmax(0,5fr) minmax(0,7fr);
+  gap:36px 52px;
+  align-items:start;
 }
-.contact-grid b{
-  display:block;font-size:10px;letter-spacing:.12em;text-transform:uppercase;
-  color:var(--mute);margin-bottom:4px;font-weight:500;
+.info-list{
+  margin:22px 0 0;
+  border-top:1px solid var(--line);
 }
-.contact-grid div{color:var(--ink-2)}
+.info-row{
+  display:grid;
+  grid-template-columns:110px minmax(0,1fr);
+  gap:8px 16px;
+  padding:12px 0;
+  border-bottom:1px solid var(--line);
+  font-size:15px;
+}
+.info-row dt{color:var(--muted)}
+.info-row dd{margin:0;color:var(--ink)}
+.hours-tbl{
+  margin:22px 0 0;
+  padding:16px 18px;
+  background:var(--alt);
+  border:1px solid var(--line);
+}
+.hours-tbl h3{
+  font-family:var(--sans);
+  font-size:14px;
+  font-weight:600;
+  margin:0 0 10px;
+}
+.hours-tbl dl{
+  margin:0;
+  display:grid;
+  grid-template-columns:minmax(0,1fr) auto;
+  gap:6px 16px;
+  font-size:14.5px;
+  font-variant-numeric:tabular-nums;
+}
+.hours-tbl dt{color:var(--muted)}
+.hours-tbl dd{margin:0;color:var(--ink);text-align:right;font-weight:500}
+
 form.book{
-  display:grid;gap:calc(var(--g)*1.5);
-  background:var(--white);border:1px solid var(--line);
-  padding:calc(var(--g)*3);border-radius:2px;
+  background:var(--surface);
+  border:1px solid var(--line);
+  padding:24px;
+  display:grid;
+  gap:16px;
 }
-form.book label{font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--mute);font-weight:500}
-form.book input,form.book select,form.book textarea{
-  width:100%;padding:12px 14px;border:1px solid var(--line);
-  border-radius:2px;background:var(--paper);color:var(--ink);outline:none;
-  transition:border-color .2s var(--ease);
+form.book h3{
+  font-size:24px;
+  line-height:1.2;
+  margin:0;
 }
-form.book input:focus,form.book select:focus,form.book textarea:focus{border-color:var(--ink);outline:none}
-form.book input:focus-visible,form.book select:focus-visible,form.book textarea:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
-form.book .row2{display:grid;grid-template-columns:1fr 1fr;gap:calc(var(--g)*1.5)}
-form.book .ok{
-  display:none;margin:0;padding:12px;background:#e6efe2;color:#2a4026;
-  border-radius:2px;font-size:13px;
+.form-intro{
+  margin:-8px 0 0;
+  font-size:14.5px;
+  color:var(--muted);
+}
+.field-row{
+  display:grid;
+  grid-template-columns:minmax(0,1fr) minmax(0,1fr);
+  gap:14px;
+}
+.field label{
+  display:block;
+  font-size:14px;
+  font-weight:500;
+  color:var(--ink);
+  margin-bottom:5px;
+}
+.field input,.field select,.field textarea{
+  width:100%;
+  min-height:44px;
+  padding:10px 12px;
+  border:1px solid var(--line-strong);
+  border-radius:3px;
+  background:var(--surface);
+  color:var(--ink);
+  font-size:15.5px;
+}
+.field textarea{min-height:84px;resize:vertical}
+.field input:focus,.field select:focus,.field textarea:focus{
+  border-color:var(--accent);
+  outline:2px solid rgba(46,67,55,.18);
+  outline-offset:0;
+}
+.form-ok{
+  display:none;
+  margin:0;
+  padding:12px 14px;
+  background:#EBF2EC;
+  border:1px solid #C2D6C6;
+  color:#203628;
+  font-size:14.5px;
+}
+.form-fine{
+  margin:0;
+  font-size:13.5px;
+  color:var(--muted);
+  line-height:1.5;
 }
 
-footer.site{
-  padding:calc(var(--g)*3.5) 0 calc(var(--g)*6);
-  display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
-  border-top:1px solid var(--line);font-size:12px;color:var(--mute);
+/* Footer */
+footer.site-foot{
+  border-top:1px solid var(--line);
+  padding:28px 0 40px;
+  font-size:14px;
+  color:var(--muted);
 }
-footer.site a{color:var(--ink);text-decoration:none;border-bottom:1px solid currentColor}
-footer.site a:hover{color:var(--ink-2)}
-footer.site a:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.foot-row{
+  display:flex;
+  justify-content:space-between;
+  align-items:baseline;
+  gap:12px 24px;
+  flex-wrap:wrap;
+}
+.foot-row a{color:var(--ink)}
 
-/* Mobile nav */
-.mnav{display:none;background:none;border:0;padding:8px;cursor:pointer;color:var(--ink)}
-.mnav svg{display:block}
-
-@media(max-width:900px){
-  .hero,.band-inner,.services,.visit,.visit-flow .wrap{grid-template-columns:1fr}
-  .visit>div:first-child{position:static}
-  .where{padding:30px 22px}
-  .hero{gap:calc(var(--g)*3)}
-  .hero-photo{aspect-ratio:5/4;max-height:420px}
-  .gallery{grid-template-columns:1fr 1fr;grid-template-rows:auto;min-height:0}
-  .gallery .tall{grid-row:auto;grid-column:1 / -1;aspect-ratio:16/10}
-  .gallery figure{aspect-ratio:1}
-  .team{grid-template-columns:1fr;max-width:420px}
-  .nav-links .hide{display:none}
-  .contact-grid,form.book .row2{grid-template-columns:1fr}
-  .hero-copy{padding-top:0}
+/* Responsive */
+@media (max-width:900px){
+  .hero-grid,.split,.contact-grid{grid-template-columns:minmax(0,1fr)}
+  .photo-strip{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .photo-strip figure:first-child{grid-column:1 / -1}
+  .roster li{grid-template-columns:minmax(0,1fr);gap:6px}
 }
-@media(max-width:560px){
-  .wrap{padding:0 calc(var(--g)*2.5)}
-  .hero-facts{grid-template-columns:1fr 1fr}
-  .gallery{grid-template-columns:1fr}
-  .hero-acts .btn{flex:1;justify-content:center}
-  .nav-hours{display:none}
+@media (max-width:760px){
+  .nav-desktop{display:none}
+  .nav-mobile{display:block}
+  .hero{padding:28px 0 40px}
+  .band{padding:40px 0}
 }
-h1,h2,h3{text-wrap:balance}p,li,figcaption{text-wrap:pretty}
+@media (max-width:540px){
+  .wrap{width:min(var(--max),100% - 28px)}
+  .field-row,.photo-strip{grid-template-columns:minmax(0,1fr)}
+  .hero-actions .btn{width:100%}
+  .info-row{grid-template-columns:minmax(0,1fr);gap:2px}
+  form.book{padding:18px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 <script src="/consent.js"></script>
 </head>
 <body>
-<div class="demo-bar"><span class="nw">Ukázka / DEMO&nbsp;— smyšlený salon&nbsp;·</span> <span class="nw">připravila&nbsp;<a href="https://nitiva.cz/ukazky/">Nitiva</a></span></div>
 
-<div class="wrap">
-  <header class="nav">
-    <a class="logo" href="#">Salon <em>Lumen</em></a>
-    <nav class="nav-links" aria-label="Hlavní">
-      <a class="hide" href="#sluzby">Služby</a>
-      <a class="hide" href="#tym">Tým</a>
-      <a class="hide" href="#navstivte">Kontakt</a>
-      <span class="nav-hours hide">Po–Pá 9–19</span>
-      <a class="btn sm" href="#rezervace">Rezervovat</a>
+<div class="demo-bar">
+  <strong>DEMO / ukázka</strong> — Salon Lumen je smyšlená firma a&nbsp;nejde o&nbsp;skutečné kadeřnictví. Ukázkový web připravila&nbsp;<a href="/ukazky/">Nitiva</a>.
+</div>
+
+<header class="site-head">
+  <div class="wrap head-row">
+    <a class="brand" href="#">Salon Lumen</a>
+    <nav class="nav-desktop" aria-label="Hlavní navigace">
+      <a href="#cenik">Ceník</a>
+      <a href="#kadernici">Kadeřníci</a>
+      <a href="#prubeh">Průběh návštěvy</a>
+      <a href="#kontakt">Kontakt</a>
+      <a class="nav-book" href="#rezervace">Objednat se</a>
     </nav>
-  </header>
+    <details class="nav-mobile">
+      <summary>Menu</summary>
+      <nav aria-label="Hlavní navigace">
+        <a href="#cenik">Ceník</a>
+        <a href="#kadernici">Kadeřníci</a>
+        <a href="#prubeh">Průběh návštěvy</a>
+        <a href="#kontakt">Kontakt</a>
+        <a class="nav-book" href="#rezervace">Objednat se</a>
+      </nav>
+    </details>
+  </div>
+</header>
 
+<main>
   <section class="hero">
-    <div class="hero-photo">
-      <img src="img/hero.jpg" alt="Interiér studia Salon Lumen – ukázková fotografie" width="1200" height="1500" fetchpriority="high">
-      <div class="cap">Vinohrady · Praha 2</div>
-    </div>
-    <div class="hero-copy">
-      <p class="eyebrow">Vlasové studio</p>
-      <h1>Střih, barva a&nbsp;klidné tempo.</h1>
-      <p class="lead">Malé studio pro lidi, kteří chtějí konzultaci, pořádnou práci a&nbsp;čas navíc&nbsp;— ne běžící pás.</p>
-      <div class="hero-acts">
-        <a class="btn" href="#rezervace">Domluvit termín</a>
-        <a class="btn ghost" href="#sluzby">Prohlédnout ceník</a>
+    <div class="wrap hero-grid">
+      <div>
+        <p class="hero-place">Kadeřnictví · Korunní 128, Praha 2 (ukázková adresa)</p>
+        <h1>Salon Lumen na&nbsp;Vinohradech.</h1>
+        <p class="lead">Střihy, barvení a&nbsp;péče o&nbsp;vlasy. Objednáváme na&nbsp;konkrétní čas a&nbsp;před každou službou si sedneme ke krátké konzultaci.</p>
+        <div class="hero-actions">
+          <a class="btn" href="#rezervace">Objednat termín</a>
+          <a class="text-link" href="#cenik">Podívat se na&nbsp;ceník</a>
+        </div>
+        <p class="hero-meta">
+          <strong>Otevřeno:</strong> Po–Pá 9:00–19:00, So 9:00–15:00<br>
+          <strong>Telefon (ukázka):</strong> +420 777 000 000
+        </p>
       </div>
-      <div class="hero-facts">
-        <div><b>4 křesla</b><span>bez fronty, bez shonu</span></div>
-        <div><b>Konzultace</b><span>před každou službou</span></div>
-        <div><b>Po–So</b><span>viz otevírací doba</span></div>
-        <div><b>Online</b><span>rezervace přes web</span></div>
+      <figure class="hero-fig">
+        <img src="img/hero.jpg" alt="Interiér kadeřnictví se zrcadly a křesly – ilustrační fotografie" width="1600" height="1200" fetchpriority="high">
+        <figcaption>Ilustrační fotografie interiéru. Salon Lumen je smyšlená firma.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="band" id="cenik">
+    <div class="wrap split">
+      <div>
+        <h2 class="sec-title">Služby a&nbsp;ceník</h2>
+        <p class="sec-note">Uvedené částky jsou ukázkový ceník v&nbsp;Kč. U&nbsp;skutečného kadeřnictví se doplní přesné ceny podle délky a&nbsp;hustoty vlasů.</p>
+        <p class="sec-note">Před první návštěvou počítáme 10–15&nbsp;minut na&nbsp;domluvu. Barvení vždy zahrnuje ošetření vlasů a&nbsp;foukanou.</p>
+      </div>
+      <div>
+        <ul class="price-list">
+          <li class="price-row">
+            <div>
+              <h3>Dámský střih</h3>
+              <p>Konzultace, mytí, střih, foukaná. Cca 60–75&nbsp;min.</p>
+            </div>
+            <span class="price-val">od 890&nbsp;Kč</span>
+          </li>
+          <li class="price-row">
+            <div>
+              <h3>Pánský střih</h3>
+              <p>Klasika i&nbsp;fade, úprava kontur. Vousy +150&nbsp;Kč.</p>
+            </div>
+            <span class="price-val">od 490&nbsp;Kč</span>
+          </li>
+          <li class="price-row">
+            <div>
+              <h3>Celobarva / tónování</h3>
+              <p>Jedna barva, péče, foukaná. Podle délky a&nbsp;hustoty.</p>
+            </div>
+            <span class="price-val">od 1&nbsp;690&nbsp;Kč</span>
+          </li>
+          <li class="price-row">
+            <div>
+              <h3>Balayage / melír</h3>
+              <p>Volné melíry, tónování, péče. Rezervace min. 3&nbsp;h.</p>
+            </div>
+            <span class="price-val">od 2&nbsp;490&nbsp;Kč</span>
+          </li>
+          <li class="price-row">
+            <div>
+              <h3>Svatební / společenský účes</h3>
+              <p>Zkouška a&nbsp;účes v&nbsp;den akce. Domácí výjezd po&nbsp;dohodě.</p>
+            </div>
+            <span class="price-val">od 1&nbsp;890&nbsp;Kč</span>
+          </li>
+          <li class="price-row">
+            <div>
+              <h3>Regenerační péče</h3>
+              <p>Intenzivní maska nebo hloubková péče. Samostatně nebo k&nbsp;barvě.</p>
+            </div>
+            <span class="price-val">od 450&nbsp;Kč</span>
+          </li>
+        </ul>
+        <p class="price-footnote">Ceny jsou ilustrační (ukázkový web smyšleného salonu).</p>
       </div>
     </div>
   </section>
-</div>
 
-<section class="band">
-  <div class="wrap band-inner">
-    <div>
-      <h2>Nejdřív se zeptáme, co vám na vlasech vadí. Pak stříháme.</h2>
-      <p>Salon Lumen je smyšlená značka&nbsp;— tahle stránka ukazuje, jak může vypadat web skutečného studia: vlastní tón, konkrétní služby, tým a&nbsp;jasná cesta k&nbsp;rezervaci.</p>
-    </div>
-    <aside class="hours" aria-label="Otevírací doba">
-      <h3>Otevírací doba</h3>
-      <dl>
-        <dt>Pondělí&nbsp;– pátek</dt><dd>9:00&nbsp;– 19:00</dd>
-        <dt>Sobota</dt><dd>9:00&nbsp;– 15:00</dd>
-        <dt>Neděle</dt><dd>zavřeno</dd>
-      </dl>
-    </aside>
-  </div>
-</section>
-
-<section class="section" id="galerie">
-  <div class="wrap">
-    <div class="orn" aria-hidden="true">
-      <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M9 1.5c.4 3.2 2.8 5.6 6 6-3.2.4-5.6 2.8-6 6-.4-3.2-2.8-5.6-6-6 3.2-.4 5.6-2.8 6-6z" fill="currentColor"/></svg>
-    </div>
-    <div class="section-head">
-      <h2>Práce, která <em>vydrží</em> i&nbsp;po týdnu.</h2>
-      <p>Ukázková galerie&nbsp;— fotografie upravené do jednotného tónu. Nejsou z&nbsp;reálného salonu.</p>
-    </div>
-    <div class="gallery">
-      <figure class="tall">
-        <img src="img/chair.jpg" alt="Kadeřnická křesla před velkými zrcadly v dřevěných rámech" width="1200" height="1500" loading="lazy">
-        <figcaption>Interiér</figcaption>
-      </figure>
-      <figure>
-        <img src="img/color.jpg" alt="Balayage" width="900" height="900" loading="lazy">
-        <figcaption>Balayage</figcaption>
-      </figure>
-      <figure>
-        <img src="img/detail.jpg" alt="Styling" width="900" height="700" loading="lazy">
-        <figcaption>Styling</figcaption>
-      </figure>
-      <figure>
-        <img src="img/makeup.jpg" alt="Svatební styling" width="900" height="700" loading="lazy">
-        <figcaption>Svatební</figcaption>
-      </figure>
-      <figure>
-        <img src="img/cut.jpg" alt="Dámský střih" width="900" height="700" loading="lazy">
-        <figcaption>Střih</figcaption>
-      </figure>
-    </div>
-  </div>
-</section>
-
-<section class="section" id="sluzby" style="padding-top:0">
-  <div class="wrap services">
-    <div class="services-side">
-      <p class="eyebrow">Ceník</p>
-      <h2 class="serif" style="font-size:clamp(28px,3.2vw,38px);font-weight:500;margin:0 0 14px;letter-spacing:-.025em;line-height:1.15">Služby, které dávají smysl napsat nahlas.</h2>
-      <p style="color:var(--mute);font-weight:300;margin:0;font-size:14px;line-height:1.55">Ceny jsou orientační ukázka v&nbsp;Kč. U&nbsp;skutečného klienta by seděly na jeho ceník a&nbsp;délku vlasů.</p>
-      <div class="note">První návštěva: krátká konzultace (10–15&nbsp;min). Barvení vždy včetně péče a&nbsp;foukané.</div>
-    </div>
-    <div class="menu" role="list">
-      <div class="menu-row" role="listitem"><div><h3>Dámský střih</h3><p>Konzultace, mytí, střih, foukaná. Cca 60–75&nbsp;min.</p></div><div class="price">890&nbsp;Kč<small>od</small></div></div>
-      <div class="menu-row" role="listitem"><div><h3>Pánský střih</h3><p>Klasika i&nbsp;fade, úprava kontur. Vousy +150&nbsp;Kč.</p></div><div class="price">490&nbsp;Kč<small>od</small></div></div>
-      <div class="menu-row" role="listitem"><div><h3>Celobarva / tónování</h3><p>Jedna barva, péče, foukaná. Podle délky a&nbsp;hustoty.</p></div><div class="price">1&nbsp;690&nbsp;Kč<small>od</small></div></div>
-      <div class="menu-row" role="listitem"><div><h3>Balayage / melír</h3><p>Volné melíry, tónování, péče. Rezervace min. 3&nbsp;h.</p></div><div class="price">2&nbsp;490&nbsp;Kč<small>od</small></div></div>
-      <div class="menu-row" role="listitem"><div><h3>Svatební / společenský účes</h3><p>Zkouška + den D. Domácí výjezd po dohodě.</p></div><div class="price">1&nbsp;890&nbsp;Kč<small>od</small></div></div>
-      <div class="menu-row" role="listitem"><div><h3>Regenerační péče</h3><p>Intenzivní maska / bond-building. Samostatně nebo k&nbsp;barvě.</p></div><div class="price">450&nbsp;Kč<small>od</small></div></div>
-    </div>
-  </div>
-</section>
-
-<section class="section" id="tym" style="padding-top:calc(var(--g)*2)">
-  <div class="wrap">
-    <div class="section-head">
-      <h2>Kdo vás <em>vezme</em> do křesla.</h2>
-      <p>Ukázkové profily&nbsp;— jména i&nbsp;biografie jsou smyšlené.</p>
-    </div>
-    <div class="team">
-      <article class="member">
-        <div class="ph"><img src="img/team2.jpg" alt="Eliška – ukázková fotografie" width="720" height="900" loading="lazy"></div>
-        <div class="bio">
-          <h3>Eliška</h3>
-          <div class="role">Majitelka · barva</div>
-          <p>Balayage a&nbsp;přirozené blond. Nejdřív plán na papír, pak štětec.</p>
-        </div>
-      </article>
-      <article class="member">
-        <div class="ph"><img src="img/team1.jpg" alt="Tereza – ukázková fotografie" width="720" height="900" loading="lazy"></div>
-        <div class="bio">
-          <h3>Tereza</h3>
-          <div class="role">Střihy · styling</div>
-          <p>Střihy, které se snadno upravují doma. Svatební účesy.</p>
-        </div>
-      </article>
-      <article class="member">
-        <div class="ph"><img src="img/barber.jpg" alt="Martin – ukázková fotografie" width="720" height="900" loading="lazy"></div>
-        <div class="bio">
-          <h3>Martin</h3>
-          <div class="role">Pánské střihy</div>
-          <p>Fade, klasické střihy a&nbsp;vousy. Povídá si, jen když chcete.</p>
-        </div>
-      </article>
-    </div>
-  </div>
-</section>
-
-<section class="visit-flow" id="navsteva">
-  <div class="wrap">
-    <div>
-      <p class="eyebrow" style="margin:0 0 12px">Jak probíhá návštěva</p>
-      <h2 class="serif" style="font-size:clamp(28px,3.2vw,38px);font-weight:500;margin:0;letter-spacing:-.025em;line-height:1.15;max-width:14ch">Od rezervace po zrcadlo, bez překvapení.</h2>
-    </div>
-    <div class="prose">
-      <p><strong>Rezervace.</strong> Termín si vyberete na webu podle služby a&nbsp;podle toho, kdo vás má stříhat. Když si nejste jistí, co objednat, napište do poznámky, co chcete na vlasech změnit. Ozveme se a&nbsp;doporučíme.</p>
-      <p><strong>Konzultace.</strong> Než vezmeme do ruky nůžky nebo štětec, probereme, jak vlasy nosíte, kolik času jim ráno dáváte a&nbsp;jaká barva na nich byla naposledy. Pomůžou i&nbsp;fotky účesů, které se vám líbí.</p>
-      <p><strong>V&nbsp;křesle.</strong> Průběžně říkáme, co děláme a&nbsp;proč. Když se během práce ukáže, že by výsledek nevypadal dobře, raději se zastavíme a&nbsp;domluvíme jinou cestu.</p>
-      <p><strong>Doma.</strong> Ukážeme vám, jak účes upravit fénem nebo jen rukama, a&nbsp;poradíme, kdy přijít příště. Kosmetiku, kterou nepotřebujete, vám prodávat nebudeme.</p>
-    </div>
-  </div>
-</section>
-
-<section class="section" id="navstivte">
-  <div class="wrap visit">
-    <div>
-      <div class="where">
-        <p class="eyebrow">Kde nás najdete</p>
-        <p class="where-addr">Korunní 128<br>120 00 Praha 2</p>
-        <p class="where-note">Vinohrady, pár kroků od náměstí Míru.</p>
-        <a class="where-link" href="https://mapy.cz/?q=Korunn%C3%AD%20128%2C%20Praha%202" target="_blank" rel="noopener">Otevřít v&nbsp;mapách</a>
-        <p class="fine">Adresa je ilustrační, salon je ukázka.</p>
+  <section class="band" id="fotografie">
+    <div class="wrap">
+      <div class="photo-head">
+        <h2 class="sec-title">Ze studia</h2>
+        <p>Ukázkové fotografie — u&nbsp;ostrého webu se nahradí snímky z&nbsp;vaší provozovny.</p>
+      </div>
+      <div class="photo-strip">
+        <figure>
+          <img src="img/detail.jpg" alt="Kadeřnice při foukání vlasů v salonu – ilustrační foto" width="1200" height="801" loading="lazy">
+          <figcaption>Foukání a&nbsp;úprava střihu</figcaption>
+        </figure>
+        <figure>
+          <img src="img/cut.jpg" alt="Dlouhé vlnité vlasy se světlým prosvětlením – ilustrační foto" width="1200" height="801" loading="lazy">
+          <figcaption>Barvení a&nbsp;tónování</figcaption>
+        </figure>
+        <figure class="portrait">
+          <img src="img/chair.jpg" alt="Kadeřnická křesla před zrcadly v dřevěném rámu – ilustrační foto" width="1200" height="1500" loading="lazy">
+          <figcaption>Pracovní místa</figcaption>
+        </figure>
       </div>
     </div>
-    <div class="contact-block" id="rezervace">
-      <p class="eyebrow">Návštěva</p>
-      <h2 class="serif" style="font-size:clamp(28px,3.2vw,36px);font-weight:500;margin:0 0 28px;letter-spacing:-.025em;line-height:1.15">Přijďte, nebo si nejdřív zamluvte čas.</h2>
-      <div class="contact-grid">
-        <div><b>Telefon</b>+420 777 000 000</div>
-        <div><b>E-mail</b>ahoj@salon-lumen.demo</div>
-        <div><b>MHD</b>tram 10, 16&nbsp;— Jiřího z&nbsp;Poděbrad</div>
-        <div><b>Parkování</b>modré zóny + garáž Atrium</div>
+  </section>
+
+  <section class="band" id="kadernici">
+    <div class="wrap split">
+      <div>
+        <h2 class="sec-title">Kdo u&nbsp;nás stříhá</h2>
+        <p class="sec-note">Jména a&nbsp;popisy jsou smyšlená pro účely ukázky. Na&nbsp;reálném webu zákazník hned vidí, na&nbsp;co se kdo zaměřuje.</p>
+        <figure class="team-photo">
+          <img src="img/barber.jpg" alt="Úprava pánského střihu a vousů nůžkami – ilustrační foto" width="900" height="600" loading="lazy">
+          <figcaption>Pánské střihy a&nbsp;úprava vousů (ilustrační foto).</figcaption>
+        </figure>
       </div>
-      <form class="book" onsubmit="event.preventDefault();document.getElementById('ok').style.display='block'">
-        <div class="row2">
-          <div><label for="n">Jméno</label><input id="n" name="name" required autocomplete="name" placeholder="Jan Novák"></div>
-          <div><label for="p">Telefon</label><input id="p" name="phone" type="tel" required autocomplete="tel" placeholder="+420 …"></div>
-        </div>
-        <div class="row2">
+      <div>
+        <ul class="roster">
+          <li>
+            <div>
+              <h3>Eliška</h3>
+              <span class="role">Barvení, zesvětlování</span>
+            </div>
+            <p>Věnuje se balayage, melírům a&nbsp;přirozeným odstínům blond. Před barvením probere stav vlasů a&nbsp;reálný výsledek po&nbsp;jedné návštěvě.</p>
+          </li>
+          <li>
+            <div>
+              <h3>Tereza</h3>
+              <span class="role">Dámské střihy, účesy</span>
+            </div>
+            <p>Stříhá středně dlouhé a&nbsp;dlouhé vlasy tak, aby držely tvar i&nbsp;při běžné domácí úpravě. Připravuje také svatební a&nbsp;společenské účesy.</p>
+          </li>
+          <li>
+            <div>
+              <h3>Martin</h3>
+              <span class="role">Pánské střihy, vousy</span>
+            </div>
+            <p>Klasické pánské střihy nůžkami i&nbsp;strojkem, přechody (fade) a&nbsp;zastřižení vousů.</p>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="band band-alt" id="prubeh">
+    <div class="wrap split">
+      <div>
+        <h2 class="sec-title">Jak probíhá návštěva</h2>
+        <p class="sec-note">Jednoduchý popis toho, co klienta čeká od&nbsp;objednání po&nbsp;odchod ze&nbsp;salonu.</p>
+      </div>
+      <ol class="steps">
+        <li>
           <div>
-            <label for="s">Služba</label>
-            <select id="s" name="service">
-              <option>Dámský střih</option><option>Pánský střih</option>
-              <option>Celobarva / tónování</option><option>Balayage / melír</option>
-              <option>Svatební účes</option><option>Regenerační péče</option>
-            </select>
+            <h3>Objednání termínu</h3>
+            <p>Vyberete si službu a&nbsp;navrhnete den. Pokud si nejste jistí, co přesně objednat, stačí napsat do&nbsp;poznámky, co chcete s&nbsp;vlasy udělat.</p>
           </div>
-          <div><label for="d">Preferovaný den</label><input id="d" name="date" type="date"></div>
-        </div>
-        <div><label for="m">Poznámka</label><textarea id="m" name="note" rows="2" placeholder="Např. dlouhé vlasy, radši odpoledne…"></textarea></div>
-        <button class="btn" type="submit">Odeslat poptávku (demo)</button>
-        <p class="ok" id="ok">Děkujeme&nbsp;— toto je jen ukázka. Žádná rezervace se neodeslala.</p>
-        <p class="fine">Formulář nic neposílá. U&nbsp;ostrého webu napojíme kalendář (Reservio, SimplyBook…).</p>
-      </form>
+        </li>
+        <li>
+          <div>
+            <h3>Krátká konzultace</h3>
+            <p>Před začátkem probereme, jak vlasy běžně nosíte, kolik času jim ráno dáváte a&nbsp;jakou barvou byly naposledy barvené. Fotka pro představu vždy pomůže.</p>
+          </div>
+        </li>
+        <li>
+          <div>
+            <h3>Práce v&nbsp;křesle</h3>
+            <p>Během stříhání nebo barvení říkáme, jak postupujeme. Pokud se ukáže, že by původní představa vlasům neprospěla, domluvíme se na&nbsp;jiném postupu.</p>
+          </div>
+        </li>
+        <li>
+          <div>
+            <h3>Doporučení na&nbsp;doma</h3>
+            <p>Na&nbsp;závěr ukážeme jednoduchou úpravu fénem nebo rukama a&nbsp;řekneme, za&nbsp;jak dlouho se vyplatí přijít na&nbsp;doplnění nebo zastřižení.</p>
+          </div>
+        </li>
+      </ol>
     </div>
-  </div>
-</section>
+  </section>
 
-<div class="wrap">
-  <footer class="site">
-    <span>Salon Lumen je smyšlená firma. Adresa, telefon, jména i&nbsp;ceny jsou ilustrační.</span>
-    <span>Chcete podobný web? <a href="https://nitiva.cz/portfolio/">nitiva.cz / portfolio</a></span>
-  </footer>
-</div>
+  <section class="band" id="kontakt">
+    <div class="wrap contact-grid">
+      <div>
+        <h2 class="sec-title">Kontakt a&nbsp;otevírací doba</h2>
+        <p class="sec-note">Adresa, telefon i&nbsp;e-mail níže jsou smyšlené údaje pro tuto ukázku.</p>
+
+        <dl class="info-list">
+          <div class="info-row">
+            <dt>Adresa</dt>
+            <dd>Korunní 128, 120 00 Praha 2 — Vinohrady<br><a href="https://mapy.cz/?q=Korunn%C3%AD%20128%2C%20Praha%202" target="_blank" rel="noopener">Zobrazit místo na&nbsp;Mapy.cz</a></dd>
+          </div>
+          <div class="info-row">
+            <dt>Telefon</dt>
+            <dd>+420 777 000 000</dd>
+          </div>
+          <div class="info-row">
+            <dt>E-mail</dt>
+            <dd>ahoj@salon-lumen.demo</dd>
+          </div>
+          <div class="info-row">
+            <dt>MHD</dt>
+            <dd>Tram 10 a&nbsp;16 — zastávka Jiřího z&nbsp;Poděbrad</dd>
+          </div>
+          <div class="info-row">
+            <dt>Parkování</dt>
+            <dd>Modré zóny v&nbsp;okolí nebo podzemní garáž Atrium</dd>
+          </div>
+        </dl>
+
+        <div class="hours-tbl">
+          <h3>Otevírací doba</h3>
+          <dl>
+            <dt>Pondělí – pátek</dt><dd>9:00 – 19:00</dd>
+            <dt>Sobota</dt><dd>9:00 – 15:00</dd>
+            <dt>Neděle</dt><dd>zavřeno</dd>
+          </dl>
+        </div>
+      </div>
+
+      <div id="rezervace">
+        <form class="book" id="bookForm">
+          <h3>Nezávazná poptávka termínu</h3>
+          <p class="form-intro">Ukázkový formulář — nic neodesílá, data se nikam neukládají.</p>
+          <div class="field-row">
+            <div class="field">
+              <label for="n">Jméno</label>
+              <input id="n" name="name" required autocomplete="name" placeholder="Jana Nováková">
+            </div>
+            <div class="field">
+              <label for="p">Telefon</label>
+              <input id="p" name="phone" type="tel" required autocomplete="tel" placeholder="+420 …">
+            </div>
+          </div>
+          <div class="field-row">
+            <div class="field">
+              <label for="s">Služba</label>
+              <select id="s" name="service">
+                <option>Dámský střih</option>
+                <option>Pánský střih</option>
+                <option>Celobarva / tónování</option>
+                <option>Balayage / melír</option>
+                <option>Svatební / společenský účes</option>
+                <option>Regenerační péče</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="d">Preferovaný den</label>
+              <input id="d" name="date" type="date">
+            </div>
+          </div>
+          <div class="field">
+            <label for="m">Poznámka (nepovinné)</label>
+            <textarea id="m" name="note" rows="3" placeholder="Např. délka vlasů nebo zda se hodí spíš odpoledne"></textarea>
+          </div>
+          <button class="btn" type="submit">Odeslat poptávku (ukázka)</button>
+          <p class="form-ok" id="bookOk" role="status" aria-live="polite">Toto je jen ukázkový formulář — žádná rezervace se neodeslala.</p>
+          <p class="form-fine">U&nbsp;skutečného webu lze napojit e-mailovou poptávku nebo rezervační kalendář (např. Reservio, SimplyBook).</p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap foot-row">
+    <span><strong>DEMO / ukázka</strong> — Salon Lumen je smyšlená firma. Adresa, telefon, jména i&nbsp;ceny jsou ilustrační.</span>
+    <span><a href="/ukazky/">Zpět na&nbsp;ukázky · nitiva.cz</a></span>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var form = document.getElementById('bookForm');
+  var ok = document.getElementById('bookOk');
+  if (form && ok) {
+    form.addEventListener('submit', function(e){
+      e.preventDefault();
+      ok.style.display = 'block';
+    });
+  }
+  var mobileMenu = document.querySelector('.nav-mobile');
+  if (mobileMenu) {
+    mobileMenu.querySelectorAll('a').forEach(function(link){
+      link.addEventListener('click', function(){ mobileMenu.removeAttribute('open'); });
+    });
+  }
+})();
+</script>
 </body>
 </html>
