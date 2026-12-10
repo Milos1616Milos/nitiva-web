@@ -1849,4 +1849,7 @@ footer button.nitiva-cookie-settings {
   html body.hero-in-view a.wa-float {
     display: none !important;
   }
+  html body.hero-in-view .nv-b {
+    display: none !important;
+  }
 }
