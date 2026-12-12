@@ -384,3 +384,17 @@
     grid-column: span 2;
   }
 }
+
+/* foto Miloše v úvodu */
+.uvod .hero-photo { text-align: center; }
+.uvod .hero-photo img { width: 100%; max-width: 260px; height: auto; display: inline-block; }
+@media (min-width: 820px) and (max-width: 1099px) {
+  .uvod .hero-grid { grid-template-columns: 1.25fr .75fr; }
+  .uvod .hero-grid .formcard { grid-column: 1 / -1; }
+  .uvod .hero-photo img { max-width: 300px; }
+}
+@media (min-width: 1100px) {
+  .uvod .hero-grid { grid-template-columns: 1.2fr .55fr .9fr; gap: 32px; }
+  .uvod .hero-photo { align-self: end; }
+  .uvod .hero-photo img { max-width: 100%; }
+}
