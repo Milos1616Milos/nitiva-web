@@ -3,7 +3,7 @@
 > Nitiva (Miloš Brisuda, IČO 29824125) dělá weby, AI chatboty, AI asistenty a automatizace v n8n pro malé firmy a živnostníky v Česku. Jsem živnostník, komunikujete přímo se mnou.
 
 ## Služby
-- [Tvorba webu pro malé firmy a živnostníky](https://nitiva.cz/tvorba-webu/): přehledný web s formulářem pro poptávky, samostatný nový web od 3 900 Kč jednorázově. Balíček První dotaz (web, odpovídač a 8 příspěvků měsíčně) je jiná služba: zřízení 4 900 Kč a provoz 1 490 Kč měsíčně (https://nitiva.cz/ponuka/).
+- [Tvorba webu pro malé firmy a živnostníky](https://nitiva.cz/tvorba-webu/): přehledný web s formulářem pro poptávky, samostatný nový web od 4 900 Kč jednorázově (https://nitiva.cz/ponuka/).
 - [AI chatbot pro web a e-shop](https://nitiva.cz/ai-chatbot/): odpovídá na časté dotazy a co neví, předá člověku.
 - [Digitální AI asistent pro web](https://nitiva.cz/ai-asistent-pro-web/): odpovídá návštěvníkům webu, spuštění během pár dnů.
 - [AI telefonní asistent](https://nitiva.cz/ai-telefon/): přijme hovor a pošle vám krátké shrnutí.
@@ -13,14 +13,12 @@
 - [Projekty a ukázky](https://nitiva.cz/ukazky/): reference a označené ukázky.
 
 ## Ceny (konečné, nejsem plátce DPH)
-- Samostatný nový web: od 3 900 Kč jednorázově (https://nitiva.cz/tvorba-webu/).
-- Balíček První dotaz (web, odpovídač a 8 příspěvků měsíčně): zřízení 4 900 Kč, provoz 1 490 Kč měsíčně, první měsíc provozu zdarma, výpověď kdykoli (https://nitiva.cz/ponuka/).
-- Odpovídač na stávající web: zřízení od 3 400 Kč, provoz 990 Kč měsíčně (https://nitiva.cz/ai-asistent-pro-web/).
+- Samostatný nový web: od 4 900 Kč jednorázově (https://nitiva.cz/tvorba-webu/, https://nitiva.cz/ponuka/).
+- Odpovídač na stávající web: zřízení od 3 400 Kč, provoz 990 Kč měsíčně, spuštění během pár dnů (https://nitiva.cz/ai-asistent-pro-web/).
 - AI telefonní asistent: zřízení 2 900 Kč, provoz od 490 Kč měsíčně jako doplněk k webu nebo sociálním sítím (https://nitiva.cz/ai-telefon/).
 - Jednoduchá automatizace (např. poptávka z formuláře do e-mailu nebo tabulky): od 2 900 Kč jednorázově (https://nitiva.cz/).
-- 8 příspěvků na sociální sítě měsíčně: od 1 490 Kč měsíčně (https://nitiva.cz/).
-- Slovensko – web s AI odpovedačom: 195 € jednorazovo a 60 € mesačne, prvý mesiac prevádzky zadarmo, nie som platca DPH (https://nitiva.cz/sk/).
-- Slovensko – samostatne: AI odpovedač na terajší web od 135 € a od 40 € mesačne, nový web od 155 €, jednoduchá automatizácia od 115 €, 8 príspevkov na sociálne siete 60 € mesačne (https://nitiva.cz/sk/).
+- 8 příspěvků na sociální sítě měsíčně: od 1 490 Kč měsíčně (https://nitiva.cz/socialni-site/).
+- Slovensko – samostatne: nový web od 4 900 Kč jednorazovo, AI odpovedač na terajší web od 135 € a od 40 € mesačne, jednoduchá automatizácia od 115 €, 8 príspevkov na sociálne siete 60 € mesačne (https://nitiva.cz/sk/).
 
 ## Reference
 - [DINGOPET](https://www.dingopet.cz/): e-shop s potřebami pro zvířata v češtině i slovenštině, platební brána Comgate, B2B portál a chatovací asistent.

@@ -48,7 +48,7 @@ h1{font-weight:400;letter-spacing:-.015em}
 .letter .byline img{display:none}
 .letter .byline b{font-size:.78125rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--kicker)}
 .letter .byline span{margin-top:2px}
-.letter > p:first-of-type{font-family:var(--serif);font-size:clamp(1.2rem,2.1vw,1.45rem);line-height:1.4;padding-left:16px;border-left:2px solid var(--green);max-width:44ch}
+.letter > p:first-of-type{font-family:var(--sans);font-size:clamp(1.2rem,2.1vw,1.45rem);line-height:1.4;padding-left:16px;border-left:2px solid var(--green);max-width:44ch}
 .hero-side{display:grid;gap:24px;align-content:end}
 .portrait-stage{position:relative;display:flex;align-items:flex-end;justify-content:center;width:100%;max-width:380px;margin:0 auto;padding:0 12px;isolation:isolate}
 .portrait-stage::before{content:"";position:absolute;left:0;right:0;bottom:0;height:64%;background:var(--green);z-index:0}
