@@ -256,7 +256,7 @@
     var style = document.createElement('style');
     style.id = 'nitiva-consent-style';
     style.textContent = [
-      '#nitiva-consent{position:fixed;z-index:2147483647;left:12px;right:12px;bottom:12px;margin:0 auto;max-width:720px;box-sizing:border-box;background:#0E1727;color:#FFFFFF;border-radius:16px;padding:18px 18px 16px;box-shadow:0 18px 50px rgba(14,23,39,.35);font:16px/1.45 'IBM Plex Sans',system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}',
+      '#nitiva-consent{position:fixed;z-index:2147483647;left:12px;right:12px;bottom:12px;margin:0 auto;max-width:720px;box-sizing:border-box;background:#0E1727;color:#FFFFFF;border-radius:16px;padding:18px 18px 16px;box-shadow:0 18px 50px rgba(14,23,39,.35);font:16px/1.45 IBM Plex Sans,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}',
       '#nitiva-consent[hidden]{display:none}',
       '#nitiva-consent p{margin:0 0 10px}',
       '#nitiva-consent a{color:#FFFFFF}',
