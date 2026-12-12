@@ -1766,12 +1766,12 @@ footer button.nitiva-cookie-settings {
     padding-bottom: 0;
   }
   html body:has(.wa-float) footer {
-    padding-bottom: 84px;
+    padding-bottom: 160px;
   }
   html body a.wa-float {
     left: auto;
-    right: 16px;
-    bottom: 14px;
+    right: 20px;
+    bottom: 92px; /* above the chat bubble (.nv-b: bottom 20px + 60px high) so they never overlap */
     background: var(--paper-card);
     color: var(--ink);
     border: 1.5px solid var(--green);
