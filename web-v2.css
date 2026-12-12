@@ -1,0 +1,95 @@
+/* Nitiva — vrstva nového vzhľadu (krémový papier, zelená, fotka) pre stránky,
+   ktoré používajú web.css. Načítava sa PO web.css a mení iba vzhľad, nie obsah.
+   Farby a tvary sú rovnaké ako na úvodnej stránke (css/style.css). */
+
+:root{
+  --bg:#F5F3EE; --alt:#ECE9E1; --card:#FBFBF8;
+  --ink:#1A1A1A; --muted:#5C5C57; --line:#D4D0C6; --field:#8B887E;
+  --green:#1F4D3A; --green-deep:#16392A; --kicker:#24684B;
+  --on-green:#F5F3EE; --on-green-muted:#CBE0D5;
+}
+html{background:var(--bg)}
+body{background:var(--bg);-webkit-font-smoothing:antialiased;overflow-x:clip}
+
+/* Odkazy a tlačidlá */
+a{color:var(--green)}
+a:hover{color:var(--ink)}
+.btn{background:var(--green);border:1px solid var(--green);border-radius:2px;color:#fff}
+.btn:hover{background:var(--green-deep);border-color:var(--green-deep);color:#fff}
+.btn.g,[data-whatsapp-slot] .btn.g{background:transparent;color:var(--ink);border:1px solid var(--ink);border-radius:2px}
+.btn.g:hover,[data-whatsapp-slot] .btn.g:hover{background:var(--ink);color:#fff;border-color:var(--ink)}
+.ghost{background:var(--card);border-radius:2px;border-color:var(--line)}
+.ghost:hover{border-color:var(--green);color:var(--green)}
+
+/* Hlavička */
+.top{position:sticky;top:0;z-index:40;background:rgba(245,243,238,.96);border-bottom:1px solid var(--line);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.logo{letter-spacing:-.025em}
+.logo:hover{color:var(--green)}
+.nav a:hover{color:var(--green)}
+.nav .check{color:var(--green);font-weight:600;text-decoration:none;padding:8px 14px;border:1px solid var(--green);border-radius:2px}
+.nav .check:hover{background:var(--green);color:#fff;text-decoration:none}
+.lang a[aria-current]{color:var(--green)}
+.menu summary{background:var(--card);border-radius:2px;border-color:var(--line)}
+.menu[open] summary{border-color:var(--green);color:var(--green)}
+.menu nav{background:var(--bg);box-shadow:0 18px 36px -20px rgba(26,26,26,.25)}
+.menu nav > a.check{color:var(--green)}
+
+/* Sekcie */
+section{border-bottom:1px solid var(--line)}
+section.alt{background:var(--alt)}
+h1{font-weight:400;letter-spacing:-.015em}
+.head{padding-top:0}
+
+/* Úvod (hero): text vľavo, fotka vpravo */
+.intro{padding-top:clamp(28px,4vw,52px);padding-bottom:clamp(48px,6vw,84px)}
+.intro .grid{align-items:end}
+.letter h1{max-width:15ch;margin-bottom:22px;font-size:clamp(2.2rem,5.2vw,3.7rem);line-height:1.08}
+.letter .byline{border-bottom:1px solid var(--line);padding-bottom:16px;margin-bottom:26px}
+.letter .byline img{display:none}
+.letter .byline b{font-size:.78125rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--kicker)}
+.letter .byline span{margin-top:2px}
+.letter > p:first-of-type{font-family:var(--serif);font-size:clamp(1.2rem,2.1vw,1.45rem);line-height:1.4;padding-left:16px;border-left:2px solid var(--green);max-width:44ch}
+.hero-side{display:grid;gap:24px;align-content:end}
+.portrait-stage{position:relative;display:flex;align-items:flex-end;justify-content:center;width:100%;max-width:380px;margin:0 auto;padding:0 12px;isolation:isolate}
+.portrait-stage::before{content:"";position:absolute;left:0;right:0;bottom:0;height:64%;background:var(--green);z-index:0}
+.portrait-stage img{position:relative;z-index:1;width:auto;max-width:100%;max-height:410px;height:auto;object-fit:contain}
+@media (max-width:960px){.hero-side{margin-top:12px}.portrait-stage{max-width:300px}.portrait-stage img{max-height:320px}}
+
+/* Karty: cena a „vyskúšajte“ */
+.pricecard,.try{margin-top:0;background:var(--card);border:1px solid var(--line);border-top:2px solid var(--ink);border-radius:0;padding:clamp(22px,2.8vw,32px)}
+.pricecard .big{color:var(--green)}
+.try h2{font-size:clamp(1.35rem,2.2vw,1.7rem)}
+
+/* Formuláre */
+form{background:var(--card);border:1px solid var(--line);border-radius:0;border-top:2px solid var(--ink)}
+input,textarea,select{background:#fff;border:1px solid var(--field);border-radius:2px}
+input:focus,textarea:focus,select:focus{outline:2px solid var(--green);outline-offset:1px;border-color:var(--green)}
+.check-sec.alt,.contact{background:var(--alt)}
+
+/* Balík, riadky, tabuľky, projekty */
+.package{background:var(--card);border:1px solid var(--line);border-top:2px solid var(--ink);border-radius:0}
+.package .amt .big{color:var(--green)}
+.row + .row{border-top:1px solid var(--line)}
+.cmp thead th{border-bottom:1px solid var(--ink)}
+.cmp td.own{color:var(--ink);background:rgba(31,77,58,.06)}
+.shot,.article-figure img,.page figure img{border-radius:0;border:1px solid var(--line)}
+.toggle button{border-radius:2px;border-color:var(--line);background:var(--card)}
+.toggle button[aria-pressed="true"]{background:var(--green);border-color:var(--green);color:#fff}
+blockquote{border-left:2px solid var(--green);margin-left:0}
+.case + .case{border-top:1px solid var(--line);padding-top:clamp(32px,5vw,56px)}
+
+/* Pätička: tmavá ako na úvodnej stránke */
+footer{background:var(--ink);color:var(--bg);border-top:0;padding:clamp(48px,6vw,76px) 0 clamp(40px,5vw,60px)}
+footer h2{font:600 .78125rem/1.4 var(--sans);letter-spacing:.09em;text-transform:uppercase;color:var(--on-green-muted);margin-bottom:14px}
+footer p{color:#CFCBC0}
+footer a,footer button{color:var(--bg);text-decoration-color:rgba(245,243,238,.4)}
+footer a:hover,footer button:hover{color:#fff;text-decoration-color:#fff}
+
+/* Banner cookies a chat v rovnakej palete */
+html #nitiva-consent{background:var(--card);border-radius:2px}
+html .nv-b,html .nv-h,html .nv-g.u,html .nv-s{background:var(--green)}
+html .nv-b:hover,html .nv-s:hover{background:var(--green-deep)}
+html .nv-p{border-radius:2px;background:var(--card)}
+
+/* Prázdne pomocné riadky nech nezobrazujú šedý pruh */
+.try .note:empty,.msg:empty{display:none}
