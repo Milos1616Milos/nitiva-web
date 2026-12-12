@@ -8,28 +8,21 @@ Jazyky: čeština, slovenština. Anglická verze: https://nitiva.cz/en/ (ceny js
 ## Služby samostatně (z úvodní stránky)
 URL: https://nitiva.cz/
 - Odpovídač na stávající web: od 3 400 Kč zřízení a 990 Kč měsíčně.
-- Nový web pro malou firmu (jedna nebo pár stránek): od 3 900 Kč jednorázově.
+- Nový web pro malou firmu (jedna nebo pár stránek): od 4 900 Kč jednorázově.
 - Jednoduchá automatizace (třeba poptávka z formuláře rovnou do e-mailu nebo tabulky): od 2 900 Kč jednorázově.
 - 8 příspěvků na sociální sítě měsíčně: od 1 490 Kč měsíčně.
 
 ## Tvorba webu
 URL: https://nitiva.cz/tvorba-webu/
-- Cena: nový samostatný web od 3 900 Kč jednorázově. Přesnou cenu napíšu, až budu znát rozsah, takže před začátkem práce víte, kolik zaplatíte.
+- Cena: nový samostatný web od 4 900 Kč jednorázově. Přesnou cenu napíšu, až budu znát rozsah, takže před začátkem práce víte, kolik zaplatíte.
 - Co dostanete: jasné sdělení nahoře na stránce, formulář pro poptávky (zpráva přijde e-mailem), rychlé načítání a pohodlné zobrazení na mobilu, srozumitelné texty, základ pro Google (titulky, popisy, nadpisy, mapa webu, strukturovaná data), propojení se sociálními sítěmi nebo AI asistentem, jen když to dává smysl.
 - Postup: napíšete mi → domluvíme rozsah a termín (termín znáte předem) → web postavím, otestuji na mobilu a spustím. Ozvu se do druhého dne.
 - Upravím i stávající web (texty, strukturu, technické nastavení). Doménu a hosting pomůžu zařídit; co je v ceně a co se platí zvlášť, uvidíte předem v nabídce.
 - Pozice na Googlu nelze předem zaručit.
 
-## Balíček První dotaz (web + odpovídač + příspěvky)
-URL: https://nitiva.cz/ponuka/
-- Cena: zřízení 4 900 Kč jednorázově, provoz 1 490 Kč měsíčně. První měsíc provozu zdarma, výpověď kdykoli.
-- Obsahuje: jednostránkový web (služby, ceník, mapa, formulář), automatický odpovídač na opakované otázky nastavený podle vašich údajů, sjednocené údaje na webu, Firmy.cz a Facebooku, 8 hotových příspěvků měsíčně na Facebook a Instagram (vy jen schválíte), měsíční přehled dotazů.
-- Spuštění do 7 dnů od podkladů. Termíny a potvrzení objednávek zůstávají na vás; bez ověřeného propojení odpovídač volná místa nezná.
-- Reklamní rozpočet na Facebooku či Googlu se neplatí s námi, hradíte jej případně přímo vy.
-
 ## Digitální AI asistent (odpovídač) na stávající web
 URL: https://nitiva.cz/ai-asistent-pro-web/
-- Cena: zřízení od 3 400 Kč, provoz 990 Kč měsíčně.
+- Cena: zřízení od 3 400 Kč, provoz 990 Kč měsíčně. Spuštění během pár dnů.
 - Odpovídá na časté dotazy i večer a o víkendu. Co neví, nevymýšlí a pošle vám to e-mailem.
 
 ## AI chatbot pro web a e-shop
@@ -48,11 +41,9 @@ URL: https://nitiva.cz/socialni-site/
 - Obsahový plán, texty v češtině nebo slovenštině, jednotná grafika, pravidelné zveřejňování na Facebooku a Instagramu. Příspěvky vždy schválíte předem.
 - Počet sledujících ani poptávek nelze předem zaručit; garantuji pravidelnost, kvalitu a jasný postup.
 
-## Slovensko – web s AI odpovedačom
+## Slovensko – web a AI odpovedač
 URL: https://nitiva.cz/sk/
-- Cena: 195 € jednorazovo a 60 € mesačne (prevádzka webu, odpovedača a 8 príspevkov), prvý mesiac prevádzky zadarmo. Nie som platca DPH.
-- Samostatne: AI odpovedač na terajší web od 135 € a od 40 € mesačne; nový web pre malú firmu (jedna alebo pár strán) od 155 €; jednoduchá automatizácia (napríklad dopyt z formulára do e-mailu alebo tabuľky) od 115 €; 8 príspevkov na sociálne siete 60 € mesačne.
-- Spustenie do 7 dní od podkladov.
+- Samostatne: nový web pre malú firmu od 4 900 Kč jednorazovo; AI odpovedač na terajší web od 135 € a od 40 € mesačne (spustenie v priebehu pár dní); jednoduchá automatizácia (napríklad dopyt z formulára do e-mailu alebo tabuľky) od 115 €; 8 príspevkov na sociálne siete 60 € mesačne. Nie som platca DPH.
 
 ## Reference
 - DINGOPET (https://www.dingopet.cz/): e-shop s potřebami pro zvířata v češtině i slovenštině, platební brána Comgate, B2B portál a chatovací asistent. Citace z webu: „Máme jeden celek: e-shop pro zákazníky, B2B portál pro prodejny a automatizace v pozadí. Feed z Německa každou hodinu hlídá dostupnost Nobby, na webu je asistent k produktům a dopravě a schválené články z Poradny jdou rovnou na e-shop. Od výběru produktu až po platbu a velkoobchodní objednávku to drží pohromadě.“ (Petra Štíchová, DINGOPET)

@@ -40,7 +40,7 @@ Tento dokument je krátky odvodený kontext pre chatboty, generátory obsahu a i
 - krémová `#F7F5F0`
 - limetková `#D9FF6F`
 - Inter pre UI a bežný text
-- Instrument Serif pre vybrané výrazové nadpisy
+- IBM Plex Sans pre všetky texty aj nadpisy
 
 ## Kontrola pred použitím
 

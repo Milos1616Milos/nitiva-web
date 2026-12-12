@@ -57,7 +57,7 @@
 (function () {
   'use strict';
   if (!('IntersectionObserver' in window)) return;
-  var hero = document.querySelector('section.hero');
+  var hero = document.querySelector('section.hero, header.hero');
   if (!hero) return;
   var mq = window.matchMedia('(max-width: 820px)');
   var heroVisible = true;
