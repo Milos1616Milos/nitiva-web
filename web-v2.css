@@ -48,7 +48,7 @@ h1{font-weight:400;letter-spacing:-.015em}
 .letter .byline img{display:none}
 .letter .byline b{font-size:.78125rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--kicker)}
 .letter .byline span{margin-top:2px}
-.letter > p:first-of-type{font-family:var(--serif);font-size:clamp(1.2rem,2.1vw,1.45rem);line-height:1.4;padding-left:16px;border-left:2px solid var(--green);max-width:44ch}
+.letter h1 + p{font-family:var(--serif);font-size:clamp(1.2rem,2.1vw,1.45rem);line-height:1.4;padding-left:16px;border-left:2px solid var(--green);max-width:44ch}
 .hero-side{display:grid;gap:24px;align-content:end}
 .portrait-stage{position:relative;display:flex;align-items:flex-end;justify-content:center;width:100%;max-width:380px;margin:0 auto;padding:0 12px;isolation:isolate}
 .portrait-stage::before{content:"";position:absolute;left:0;right:0;bottom:0;height:64%;background:var(--green);z-index:0}
@@ -93,3 +93,16 @@ html .nv-p{border-radius:2px;background:var(--card)}
 
 /* Prázdne pomocné riadky nech nezobrazujú šedý pruh */
 .try .note:empty,.msg:empty{display:none}
+
+/* Články: odstup pod hlavičkou */
+.article-layout{padding-top:clamp(24px,3vw,40px)}
+
+/* Poradňa: zoznam článkov ako čisté karty (celá karta je odkaz, nepodčiarkuje sa) */
+.advice-card{display:block;text-decoration:none;color:var(--ink);padding:clamp(20px,2.4vw,28px) 0;border-bottom:1px solid var(--line)}
+.advice-card:hover{color:var(--ink)}
+.advice-card:hover h2{color:var(--green);text-decoration:underline;text-underline-offset:.16em}
+.advice-card .tag{display:block;font-size:.78125rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--kicker)}
+.advice-card h2{margin:6px 0 8px}
+.advice-card p{color:var(--muted);margin:0 0 8px}
+.advice-card .more{display:inline-block;color:var(--green);font-weight:600;font-size:.9375rem}
+.advice-card .more::after{content:" \2192"}

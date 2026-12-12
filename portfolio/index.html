@@ -6,62 +6,76 @@
 <meta property="og:title" content="Portfolio: websites and AI assistants | Nitiva"><meta property="og:description" content="Real websites built by Nitiva (odborne-tepovanie.sk, dingopet.cz) plus demo samples: Shorts, small-business websites and AI assistants."><meta property="og:url" content="https://nitiva.cz/portfolio/">
 <meta property="og:image" content="https://nitiva.cz/og-en-2026-12.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Miloš Brisuda, Nitiva. Customers keep asking you the same questions? Let your website answer them. Website from €155 one-off.">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://nitiva.cz/og-en-2026-12.jpg">
-<link rel="icon" href="/favicon.svg">
+<meta name="theme-color" content="#F5F3EE"><link rel="icon" href="/favicon.svg">
 
-<script src="/consent.js"></script><link rel="stylesheet" href="/style.css?v=5">
+<script src="/consent.js"></script><link rel="preload" href="/fonts/Newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/IBMPlexSans-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/web.css?v=1">
+<link rel="stylesheet" href="/web-v2.css?v=1">
 <style id="pf">
-.pf-hero{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:48px;align-items:center}
-.pf h1{font-size:clamp(34px,4.6vw,56px);line-height:1.06;letter-spacing:-.035em;font-weight:850;margin:8px 0 16px;color:#fff;max-width:18ch}
-.pf .lead{color:#C9D0DC;margin-bottom:24px}
+.pf h1,.intro h1{font-size:clamp(2rem,4.4vw,3.2rem);line-height:1.1;letter-spacing:-.015em;font-weight:400;margin:8px 0 16px;max-width:20ch}
+.pf .lead{color:var(--muted);margin-bottom:24px;max-width:60ch}
 .cz{display:block;font-size:15px;color:var(--muted);margin-top:6px;font-style:normal}
-.pf .cz{color:var(--soft)}
 .stats{display:flex;gap:28px;flex-wrap:wrap}
-.stat{display:flex;gap:10px;align-items:baseline}.stat .num{font-weight:800;color:#fff;font-variant-numeric:tabular-nums}.stat .num:after{content:"."}
-.stat b{display:block;color:#fff;line-height:1.3}.stat span{display:block;color:var(--soft);font-size:14px}
-.pf .frame{justify-self:center}.pf .frame video{display:block;width:min(280px,100%);aspect-ratio:9/16;object-fit:cover;border-radius:16px;box-shadow:0 30px 60px -30px rgba(0,0,0,.8)}
+.stat b{display:block;line-height:1.3}.stat span{display:block;color:var(--muted);font-size:14px}
+.pf-hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:40px;align-items:center}
+.pf-hero .frame video{width:100%;max-height:420px;object-fit:cover;border:1px solid var(--line)}
+.intro{padding:clamp(32px,5vw,56px) 0 clamp(20px,3vw,32px);border-bottom:1px solid var(--line)}
+.intro p{max-width:60ch;color:var(--muted)}
 .sh{margin-bottom:12px}.sh h2{margin:0 0 10px}
-#work .lead,#demos .lead{margin-bottom:28px}
+#work .lead,#demos .lead{margin-bottom:28px;color:var(--muted);max-width:60ch}
 .proj{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:56px;align-items:center;padding:48px 0;border-top:1px solid var(--line)}
 .proj.rev .mock{order:2}
 .mock{position:relative;padding:0 24px 40px 0}
-.laptop{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#fff;box-shadow:0 30px 60px -36px rgba(14,23,39,.5)}
-.laptop .bar{display:flex;gap:6px;align-items:center;padding:9px 12px;background:var(--ground);border-bottom:1px solid var(--line)}
-.laptop .bar i{width:9px;height:9px;border-radius:50%;background:#C9D0DA}.laptop .bar span{margin-left:8px;font-size:12.5px;color:var(--muted)}
+.laptop{border:1px solid var(--line);overflow:hidden;background:#fff}
+.laptop .bar{display:flex;gap:6px;align-items:center;padding:9px 12px;background:var(--alt);border-bottom:1px solid var(--line)}
+.laptop .bar i{width:9px;height:9px;border-radius:50%;background:var(--line)}.laptop .bar span{margin-left:8px;font-size:12.5px;color:var(--muted)}
 .laptop img{display:block;width:100%}
-.phone{position:absolute;right:0;bottom:0;width:24%;border:5px solid var(--navy);border-radius:20px;overflow:hidden;background:var(--navy);box-shadow:0 20px 40px -20px rgba(14,23,39,.6)}
+.phone{position:absolute;right:0;bottom:0;width:24%;border:5px solid var(--ink);border-radius:18px;overflow:hidden;background:var(--ink)}
 .phone img{display:block;width:100%}
-.proj h3{font-size:26px;letter-spacing:-.02em;margin:6px 0 10px}
-.tag{font-size:13.5px;font-weight:600;color:var(--muted)}
+.proj h3{font-size:clamp(1.5rem,2.4vw,1.9rem);margin:6px 0 10px}
+.tag{font-size:.78125rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--kicker)}
 ul.f{padding-left:20px;margin:16px 0 24px}ul.f li{margin-bottom:6px}
-.demos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
-.demos .card{display:flex;flex-direction:column}
-.demos .top{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}
-.demos .num{font-weight:800;color:var(--ink)}.demos .num:after{content:"."}
-.tag.demo{background:var(--ground);padding:3px 8px;border-radius:6px;color:var(--ink)}
-.demos video{display:block;width:100%;height:240px;object-fit:cover;border-radius:10px;background:var(--navy)}
-.prev{height:240px;border-radius:10px;display:grid;place-items:center}
-.prev.salon,.prev.ai{height:auto;aspect-ratio:3/2}
-.prev.salon{padding:0;overflow:hidden;background:#EFE7DF}.prev.salon img{width:100%;height:100%;object-fit:cover;display:block}
-.prev.ai{padding:0;overflow:hidden;background:#ebe7df}.prev.ai img{width:100%;height:100%;object-fit:cover;display:block}
-.demos h4{font-size:19px;letter-spacing:-.015em;margin:16px 0 6px}
-.demos p{margin:0 0 12px}
-.lk{margin-top:auto;color:var(--ink);font-weight:700;text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
-.lk:hover{color:var(--ink)}
-.lk:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
-#demos .cta{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;background:var(--navy);color:#fff;border-radius:14px;padding:32px;margin-top:48px}
-#demos .cta h2{color:#fff;margin:0 0 6px}#demos .cta p{color:#C9D0DC;margin:0}
-@media(max-width:900px){.prev.salon,.prev.ai{max-width:520px}.pf-hero,.proj,.demos{grid-template-columns:1fr}.proj.rev .mock{order:0}.mock{padding-right:16px}}
+.proj .btn{width:auto}
+.demos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 40px}
+.demo-item{display:flex;flex-direction:column;border-top:2px solid var(--ink);padding-top:20px;background:var(--card);padding:20px}
+.demo-meta{font-size:.78125rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--kicker);margin:0 0 14px}
+.demo-shot{margin:0 0 18px;border:1px solid var(--line);background:var(--alt);aspect-ratio:16/10;overflow:hidden}
+.demo-shot img{width:100%;height:100%;object-fit:cover;display:block}
+.demo-item h3{font-size:1.4rem;line-height:1.25;margin:0 0 8px}
+.demo-item .demo-desc{margin:0 0 18px;color:var(--muted);font-size:15.5px;line-height:1.6;max-width:48ch}
+.lk{margin-top:auto;display:inline-flex;align-items:center;align-self:flex-start;min-height:44px;color:var(--green);font-weight:600}
+#demos .cta{display:flex;justify-content:space-between;align-items:center;gap:20px 28px;flex-wrap:wrap;background:var(--green);color:var(--on-green);padding:28px 32px;margin-top:52px}
+#demos .cta h2{color:var(--on-green);font-size:clamp(1.4rem,2.4vw,1.8rem);margin:0 0 6px}#demos .cta p{color:var(--on-green-muted);margin:0;max-width:52ch}
+#demos .cta .btn{background:var(--bg);border-color:var(--bg);color:var(--ink);width:auto}
+#demos .cta .btn:hover{background:#fff;color:var(--green)}
+@media(max-width:900px){.pf-hero,.proj,.demos{grid-template-columns:1fr}.proj.rev .mock{order:0}.mock{padding-right:16px}}
+@media(max-width:520px){#demos .cta{padding:24px 20px}#demos .cta .btn{width:100%}}
 </style>
 </head><body>
-<header class="site">
- <div class="wrap nav">
-  <a class="logo" href="/en/" aria-label="Nitiva – home"><i>n</i>nitiva</a>
-  <nav aria-label="Main menu" id="hlavni-menu"><ul id="menu-odkazy">
-   <li><a href="/en/#services">Services</a></li><li><a href="/en/#projects">Projects</a></li><li><a href="/en/offer/">Offer</a></li><li><a href="/en/#contact">Contact</a></li>
-   <li class="mlang" role="group" aria-label="Jazyk / Language"><a href="/" hreflang="cs" lang="cs">Česky</a><a href="/sk/" hreflang="sk" lang="sk">Slovensky</a><a href="/en/" hreflang="en" lang="en" aria-current="true">English</a></li>
-  </ul></nav>
-  <div class="navr"><span class="lang" role="group" aria-label="Jazyk / Language"><a href="/" hreflang="cs" lang="cs">CS</a><a href="/sk/" hreflang="sk" lang="sk">SK</a><a href="/en/" hreflang="en" lang="en" aria-current="true">EN</a></span><a class="btn c s" href="/en/#contact">Get in touch</a><button class="mnav" type="button" aria-expanded="false" aria-controls="menu-odkazy" aria-label="Open menu"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 6h14M3 10h14M3 14h14"/></svg></button></div>
- </div>
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="/en/" aria-label="Nitiva – home">nitiva</a>
+    <nav class="nav" aria-label="Main menu">
+      <a href="/en/#projects">Projects</a>
+      <a href="/en/#services">Services and prices</a>
+      <a href="/en/#how">How it works</a>
+      <a href="/en/offer/">Offer</a>
+      <a class="check" href="/en/#contact">Get in touch</a>
+      <span class="lang"><a href="/" lang="cs">CS</a><a href="/sk/" lang="sk">SK</a><a href="/en/" lang="en">EN</a></span>
+    </nav>
+    <details class="menu">
+      <summary aria-label="Open menu">Menu</summary>
+      <nav aria-label="Mobile menu">
+        <a class="check" href="/en/#contact">Get in touch</a>
+        <a href="/en/#projects">Projects</a>
+        <a href="/en/#services">Services and prices</a>
+        <a href="/en/#how">How it works</a>
+        <a href="/en/offer/">Offer</a>
+        <span class="lang"><a href="/" lang="cs">CS</a><a href="/sk/" lang="sk">SK</a><a href="/en/" lang="en">EN</a></span>
+      </nav>
+    </details>
+  </div>
 </header>
 <main>
 <div class="page-head pf"><div class="wrap pf-hero">
@@ -125,13 +139,37 @@ ul.f{padding-left:20px;margin:16px 0 24px}ul.f li{margin-bottom:6px}
 
 </main>
 <footer>
- <div class="wrap cols">
-  <div><b>Nitiva</b><br>Technology that connects.<br>Miloš Brisuda<br>Kubelíkova 1258/43, 130 00 Praha 3, Czech Republic<br>Business ID (IČO) 29824125</div>
-  <div><b>Services</b><br><a href="/en/web-design/">Website design for small businesses</a><br><a href="/en/ai-chatbot/">AI chatbot for your website</a><br><a href="/en/ai-phone-assistant/">AI phone assistant</a><br><a href="/en/social-media/">Social media management</a></div>
-  <div><b>Contact</b><br><a href="mailto:milos@nitiva.cz">milos@nitiva.cz</a><br><a href="/en/offer/">First Inquiry package</a></div>
-  <div><b>Privacy</b><br><a href="/en/privacy/">Privacy policy</a><br>Marketing and analytics cookies (Meta Pixel, Microsoft Clarity and Google Analytics) are used only after you consent. <button type="button" class="nitiva-cookie-settings">Cookie settings</button></div>
- </div>
+  <div class="wrap">
+    <div>
+      <h2>Nitiva</h2>
+      <p>Miloš Brisuda<br>Kubelíkova 1258/43, 130&nbsp;00&nbsp;Praha&nbsp;3, Czech Republic<br>Business ID (IČO) 29824125</p>
+      <p>Formerly: Marketing srdcem, BotEffex.</p>
+    </div>
+    <div>
+      <h2>Services</h2>
+      <ul>
+        <li><a href="/en/web-design/">Website design for small businesses</a></li>
+        <li><a href="/en/ai-chatbot/">AI chatbot for your website</a></li>
+        <li><a href="/en/ai-phone-assistant/">AI phone assistant</a></li>
+        <li><a href="/en/social-media/">Social media management</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2>Contact</h2>
+      <ul>
+        <li><a href="mailto:milos@nitiva.cz">milos@nitiva.cz</a></li>
+        <li><a href="/en/offer/">First Inquiry package</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2>Privacy</h2>
+      <ul>
+        <li><a href="/en/privacy/">Privacy policy</a></li>
+        <li><button type="button" class="nitiva-cookie-settings">Cookie settings</button></li>
+      </ul>
+      <p>Marketing and analytics cookies (Meta Pixel, Microsoft Clarity and Google Analytics) are used only after you consent.</p>
+    </div>
+  </div>
 </footer>
 
-<script src="/nav.js" defer></script>
 </body></html>
