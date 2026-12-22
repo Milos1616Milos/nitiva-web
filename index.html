@@ -35,26 +35,26 @@
 <link rel="stylesheet" href="/css/uvod-2026-12.css">
 </head>
 <body>
-<a class="skip" href="#kontakt">Přeskočit na kontrolu webu</a>
+<a class="skip" href="#kontrola">Přeskočit na kontrolu webu</a>
 
 <header class="top">
   <div class="wrap">
     <a class="logo" href="#obsah" aria-label="Nitiva – úvod">nitiva</a>
     <nav class="nav" id="hlavni-menu" aria-label="Hlavní menu">
       <a href="#prace">Práce</a>
-      <a href="#balicek">Služby a&nbsp;ceny</a>
+      <a href="/ponuka/">Služby a&nbsp;ceny</a>
       <a href="#videa">Videa</a>
       <a href="/poradna/">Poradna</a>
       <a href="#kontakt">Kontakt</a>
-      <a class="check" href="#kontakt">Kontrola webu zdarma</a>
+      <a class="check" href="#kontrola">Kontrola webu zdarma</a>
       <span class="lang"><a href="/" aria-current="true" lang="cs">CS</a><a href="/sk/" lang="sk">SK</a><a href="/en/" lang="en">EN</a></span>
     </nav>
     <details class="menu">
       <summary aria-label="Otevřít menu">Menu</summary>
       <nav aria-label="Menu pro mobil">
-        <a class="check" href="#kontakt">Kontrola webu zdarma</a>
+        <a class="check" href="#kontrola">Kontrola webu zdarma</a>
         <a href="#prace">Práce</a>
-        <a href="#balicek">Služby a&nbsp;ceny</a>
+        <a href="/ponuka/">Služby a&nbsp;ceny</a>
         <a href="#videa">Videa</a>
         <a href="/poradna/">Poradna</a>
         <a href="#kontakt">Kontakt</a>
@@ -154,6 +154,49 @@
   <a class="btn" href="/objednat/">Chci náhled svého webu</a>
 </div></section>
 </div>
+
+<section id="kontrola" class="check-sec alt" aria-labelledby="ps-title">
+  <div class="wrap">
+    <div class="folio">
+      <span class="kicker"><span class="kicker-num">01</span> Kontrola webu zdarma</span>
+      <span class="folio-mark">Zdarma a&nbsp;nezávazně</span>
+    </div>
+
+    <div class="check-grid">
+      <div class="check-copy">
+        <h2 id="ps-title">Pošlete mi adresu svého webu a&nbsp;podívám se, co na něm zákazníkům chybí</h2>
+        <p class="lead">Zdarma a&nbsp;nezávazně. Automatická kontrola trvá asi 20&nbsp;sekund a&nbsp;výsledek uvidíte tady.</p>
+        <div class="check-visual">
+          <div class="portrait-stage portrait-stage--check">
+            <img src="/assets/v2/cutouts/telefon-skrina.webp" width="729" height="1243" alt="Miloš Brisuda s telefonem při kontrole webu" decoding="async">
+          </div>
+        </div>
+      </div>
+
+      <form id="checkForm" novalidate>
+        <div class="pair">
+          <div>
+            <label for="cu">Adresa webu nebo profilu</label>
+            <input id="cu" name="url" placeholder="např. www.vasefirma.cz" required maxlength="200" autocomplete="url" inputmode="url">
+          </div>
+          <div>
+            <label for="ce">E-mail nebo telefon</label>
+            <input id="ce" name="contact" type="text" autocomplete="on" required maxlength="120">
+          </div>
+        </div>
+        <details class="addnote">
+          <summary>Přidat poznámku (nepovinné)</summary>
+          <label for="cn">Na co se mám zaměřit?</label>
+          <textarea id="cn" name="note" rows="3" maxlength="400"></textarea>
+        </details>
+        <input class="hp" name="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <button class="btn" type="submit" id="csend">Zkontrolovat web zdarma</button>
+        <div id="cmsg" class="msg" role="status" aria-live="polite"></div>
+        <p class="privacy">Údaje použiji jen k&nbsp;odpovědi na váš dotaz. Podrobnosti v&nbsp;<a href="/ochrana-osobnich-udaju/">zásadách ochrany osobních údajů</a>.</p>
+      </form>
+    </div>
+  </div>
+</section>
 
 <section id="otazky" aria-labelledby="otazky-title">
   <div class="wrap">
@@ -398,6 +441,7 @@
   });
 })();
 </script>
+<script src="/chat-timeout.js"></script>
 <script src="https://n8n.178-105-83-205.sslip.io/webhook/nitiva-widget.js" async></script>
 <script>(function(){try{var q=new URLSearchParams(location.search);if(q.get('utm_source')!=='meta')return;function go(){var e=document.getElementById('kontrola')||document.getElementById('kontakt');if(e&&window.scrollY<300){e.scrollIntoView({behavior:'instant',block:'start'});}}window.addEventListener('load',function(){setTimeout(go,300);setTimeout(go,1200);});}catch(e){}})();</script>
 <script src="/nav.js"></script>
