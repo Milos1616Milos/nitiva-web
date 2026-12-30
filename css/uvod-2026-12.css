@@ -385,6 +385,26 @@
   }
 }
 
+/* reference: porovnání před a po */
+.uvod .ba { display: grid; }
+.uvod .ba figure { margin: 0; min-width: 0; }
+.uvod .ba figcaption {
+  padding: 10px 24px;
+  font: 600 14px/1.4 var(--sans);
+  color: var(--ink);
+  background: var(--paper-alt);
+}
+.uvod .ba .after figcaption {
+  background: var(--green);
+  color: var(--on-green);
+}
+@media (min-width: 820px) {
+  .uvod .ba { grid-template-columns: 1fr 1fr; }
+  .uvod .proof.wide .in > p { max-width: 74ch; }
+  .uvod .proof.side { display: grid; grid-template-columns: 1fr 1fr; align-items: center; }
+  .uvod .proof.side > img { border-bottom: 0; }
+}
+
 /* foto Miloše v úvodu */
 .uvod .hero-photo { text-align: center; }
 .uvod .hero-photo img { width: 100%; max-width: 260px; height: auto; display: inline-block; }
